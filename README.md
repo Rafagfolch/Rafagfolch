@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC2EB,100:F06292&height=160&section=header&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:F48FB1,100:D81B60&height=160&section=header&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%40+byron.solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%26+Sales+advisor+%40+byron.solutions" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ### 🛠️ Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,git,vscode,linux,debian,kali" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" />
 </p>
 
 ### 📊 GitHub stats
@@ -31,4 +31,4 @@
   <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F06292,100:FBC2EB&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:D81B60,100:F48FB1&height=120&section=footer" />
