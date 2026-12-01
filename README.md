@@ -1,11 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:F48FB1,100:D81B60&height=160&section=header&animation=fadeIn" />
+<img width="100%" src="https://raw.githubusercontent.com/Rafagfolch/Rafagfolch/main/matrix-pink.svg" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%26+Sales+advisor+%40+byron.solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F06292&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%26+Sales+advisor+%40+byron.solutions" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rafagfolch&color=58A6FF&style=flat-square&label=Profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=Rafagfolch&color=F06292&style=flat-square&label=Profile+views" />
 </p>
 
 ### 👩‍💻 About me
@@ -17,7 +17,10 @@
 
 ### 🛠️ Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,git,vscode,linux,debian,kali" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
 ### 📊 GitHub stats
