@@ -1,0 +1,1529 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+<style>
+text{font-family:"MS Gothic","Noto Sans Mono CJK JP","Courier New",monospace;font-size:16px;text-anchor:middle}
+.c{animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
+.b{animation:blink 1.2s steps(1) infinite}
+@keyframes fall{from{transform:translateY(0)}to{transform:translateY(570px)}}
+@keyframes blink{50%{opacity:.25}}
+</style>
+<rect width="1000" height="170" fill="#0d1117"/>
+<g class="c" style="animation-duration:4.96s;animation-delay:-0.75s">
+<text x="10" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ｴ</text>
+<text x="10" y="-364" fill="#F06292" fill-opacity="0.20" class="b">ﾓ</text>
+<text x="10" y="-346" fill="#F06292" fill-opacity="0.25" class="b">ﾖ</text>
+<text x="10" y="-328" fill="#F06292" fill-opacity="0.30">ﾑ</text>
+<text x="10" y="-310" fill="#F06292" fill-opacity="0.35">ｶ</text>
+<text x="10" y="-292" fill="#F06292" fill-opacity="0.40">ｵ</text>
+<text x="10" y="-274" fill="#F06292" fill-opacity="0.45">ﾔ</text>
+<text x="10" y="-256" fill="#F06292" fill-opacity="0.50">7</text>
+<text x="10" y="-238" fill="#F06292" fill-opacity="0.55">ｿ</text>
+<text x="10" y="-220" fill="#F06292" fill-opacity="0.60">ﾖ</text>
+<text x="10" y="-202" fill="#F06292" fill-opacity="0.65">ﾕ</text>
+<text x="10" y="-184" fill="#F06292" fill-opacity="0.70">ｴ</text>
+<text x="10" y="-166" fill="#F06292" fill-opacity="0.75">ｳ</text>
+<text x="10" y="-148" fill="#F06292" fill-opacity="0.80">ｹ</text>
+<text x="10" y="-130" fill="#F06292" fill-opacity="0.85">ｺ</text>
+<text x="10" y="-112" fill="#F06292" fill-opacity="0.90">ﾕ</text>
+<text x="10" y="-94" fill="#F06292" fill-opacity="0.95">7</text>
+<text x="10" y="-76" fill="#FFE4EE">ｷ</text>
+</g>
+<g class="c" style="animation-duration:4.96s;animation-delay:-3.23s">
+<text x="10" y="-382" fill="#F06292" fill-opacity="0.15">ﾕ</text>
+<text x="10" y="-364" fill="#F06292" fill-opacity="0.20" class="b">ﾈ</text>
+<text x="10" y="-346" fill="#F06292" fill-opacity="0.26" class="b">0</text>
+<text x="10" y="-328" fill="#F06292" fill-opacity="0.31">ｴ</text>
+<text x="10" y="-310" fill="#F06292" fill-opacity="0.36">ﾐ</text>
+<text x="10" y="-292" fill="#F06292" fill-opacity="0.42">ﾌ</text>
+<text x="10" y="-274" fill="#F06292" fill-opacity="0.47">ﾎ</text>
+<text x="10" y="-256" fill="#F06292" fill-opacity="0.52">ﾎ</text>
+<text x="10" y="-238" fill="#F06292" fill-opacity="0.57">ﾀ</text>
+<text x="10" y="-220" fill="#F06292" fill-opacity="0.63">ﾝ</text>
+<text x="10" y="-202" fill="#F06292" fill-opacity="0.68">ｶ</text>
+<text x="10" y="-184" fill="#F06292" fill-opacity="0.73">ﾒ</text>
+<text x="10" y="-166" fill="#F06292" fill-opacity="0.79">ﾆ</text>
+<text x="10" y="-148" fill="#F06292" fill-opacity="0.84">ﾃ</text>
+<text x="10" y="-130" fill="#F06292" fill-opacity="0.89" class="b">ｵ</text>
+<text x="10" y="-112" fill="#F06292" fill-opacity="0.95">ﾋ</text>
+<text x="10" y="-94" fill="#FFE4EE">ﾆ</text>
+</g>
+<g class="c" style="animation-duration:4.18s;animation-delay:-2.05s">
+<text x="30" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾛ</text>
+<text x="30" y="-364" fill="#F06292" fill-opacity="0.27">ﾔ</text>
+<text x="30" y="-346" fill="#F06292" fill-opacity="0.39">7</text>
+<text x="30" y="-328" fill="#F06292" fill-opacity="0.51">ﾝ</text>
+<text x="30" y="-310" fill="#F06292" fill-opacity="0.64">ﾐ</text>
+<text x="30" y="-292" fill="#F06292" fill-opacity="0.76" class="b">ﾎ</text>
+<text x="30" y="-274" fill="#F06292" fill-opacity="0.88">ｶ</text>
+<text x="30" y="-256" fill="#FFE4EE">ﾏ</text>
+</g>
+<g class="c" style="animation-duration:4.18s;animation-delay:-4.14s">
+<text x="30" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ｵ</text>
+<text x="30" y="-364" fill="#F06292" fill-opacity="0.20">ﾝ</text>
+<text x="30" y="-346" fill="#F06292" fill-opacity="0.25">ﾕ</text>
+<text x="30" y="-328" fill="#F06292" fill-opacity="0.30">7</text>
+<text x="30" y="-310" fill="#F06292" fill-opacity="0.35">0</text>
+<text x="30" y="-292" fill="#F06292" fill-opacity="0.40">ﾛ</text>
+<text x="30" y="-274" fill="#F06292" fill-opacity="0.45">ﾎ</text>
+<text x="30" y="-256" fill="#F06292" fill-opacity="0.50" class="b">ﾘ</text>
+<text x="30" y="-238" fill="#F06292" fill-opacity="0.55">ｴ</text>
+<text x="30" y="-220" fill="#F06292" fill-opacity="0.60" class="b">ﾃ</text>
+<text x="30" y="-202" fill="#F06292" fill-opacity="0.65">ﾀ</text>
+<text x="30" y="-184" fill="#F06292" fill-opacity="0.70" class="b">ﾐ</text>
+<text x="30" y="-166" fill="#F06292" fill-opacity="0.75">ﾍ</text>
+<text x="30" y="-148" fill="#F06292" fill-opacity="0.80">ﾂ</text>
+<text x="30" y="-130" fill="#F06292" fill-opacity="0.85">7</text>
+<text x="30" y="-112" fill="#F06292" fill-opacity="0.90">ﾔ</text>
+<text x="30" y="-94" fill="#F06292" fill-opacity="0.95">ﾋ</text>
+<text x="30" y="-76" fill="#FFE4EE">ﾜ</text>
+</g>
+<g class="c" style="animation-duration:7.48s;animation-delay:-7.16s">
+<text x="50" y="-382" fill="#F06292" fill-opacity="0.15">ｶ</text>
+<text x="50" y="-364" fill="#F06292" fill-opacity="0.24">ｿ</text>
+<text x="50" y="-346" fill="#F06292" fill-opacity="0.34">ｱ</text>
+<text x="50" y="-328" fill="#F06292" fill-opacity="0.43">ﾖ</text>
+<text x="50" y="-310" fill="#F06292" fill-opacity="0.53" class="b">ﾃ</text>
+<text x="50" y="-292" fill="#F06292" fill-opacity="0.62">ﾋ</text>
+<text x="50" y="-274" fill="#F06292" fill-opacity="0.72">ﾘ</text>
+<text x="50" y="-256" fill="#F06292" fill-opacity="0.81">ｹ</text>
+<text x="50" y="-238" fill="#F06292" fill-opacity="0.91">ﾑ</text>
+<text x="50" y="-220" fill="#FFE4EE">ﾚ</text>
+</g>
+<g class="c" style="animation-duration:7.48s;animation-delay:-3.42s">
+<text x="50" y="-382" fill="#F06292" fill-opacity="0.15" class="b">2</text>
+<text x="50" y="-364" fill="#F06292" fill-opacity="0.20">4</text>
+<text x="50" y="-346" fill="#F06292" fill-opacity="0.25">ﾜ</text>
+<text x="50" y="-328" fill="#F06292" fill-opacity="0.30">ﾊ</text>
+<text x="50" y="-310" fill="#F06292" fill-opacity="0.35" class="b">ﾊ</text>
+<text x="50" y="-292" fill="#F06292" fill-opacity="0.40">ﾙ</text>
+<text x="50" y="-274" fill="#F06292" fill-opacity="0.45" class="b">ｽ</text>
+<text x="50" y="-256" fill="#F06292" fill-opacity="0.50">ｾ</text>
+<text x="50" y="-238" fill="#F06292" fill-opacity="0.55">ｸ</text>
+<text x="50" y="-220" fill="#F06292" fill-opacity="0.60" class="b">ｴ</text>
+<text x="50" y="-202" fill="#F06292" fill-opacity="0.65">ﾕ</text>
+<text x="50" y="-184" fill="#F06292" fill-opacity="0.70">ｷ</text>
+<text x="50" y="-166" fill="#F06292" fill-opacity="0.75" class="b">ﾘ</text>
+<text x="50" y="-148" fill="#F06292" fill-opacity="0.80">ｾ</text>
+<text x="50" y="-130" fill="#F06292" fill-opacity="0.85">ｺ</text>
+<text x="50" y="-112" fill="#F06292" fill-opacity="0.90">ﾇ</text>
+<text x="50" y="-94" fill="#F06292" fill-opacity="0.95" class="b">ﾏ</text>
+<text x="50" y="-76" fill="#FFE4EE">9</text>
+</g>
+<g class="c" style="animation-duration:5.70s;animation-delay:-5.57s">
+<text x="70" y="-382" fill="#F06292" fill-opacity="0.15">ﾏ</text>
+<text x="70" y="-364" fill="#F06292" fill-opacity="0.21" class="b">ｺ</text>
+<text x="70" y="-346" fill="#F06292" fill-opacity="0.27">ﾆ</text>
+<text x="70" y="-328" fill="#F06292" fill-opacity="0.33">ﾏ</text>
+<text x="70" y="-310" fill="#F06292" fill-opacity="0.39">ｻ</text>
+<text x="70" y="-292" fill="#F06292" fill-opacity="0.45">ｾ</text>
+<text x="70" y="-274" fill="#F06292" fill-opacity="0.51">ﾒ</text>
+<text x="70" y="-256" fill="#F06292" fill-opacity="0.57">ﾝ</text>
+<text x="70" y="-238" fill="#F06292" fill-opacity="0.64">ｲ</text>
+<text x="70" y="-220" fill="#F06292" fill-opacity="0.70">ﾄ</text>
+<text x="70" y="-202" fill="#F06292" fill-opacity="0.76">ｶ</text>
+<text x="70" y="-184" fill="#F06292" fill-opacity="0.82">ﾁ</text>
+<text x="70" y="-166" fill="#F06292" fill-opacity="0.88">ｻ</text>
+<text x="70" y="-148" fill="#F06292" fill-opacity="0.94">ｿ</text>
+<text x="70" y="-130" fill="#FFE4EE">4</text>
+</g>
+<g class="c" style="animation-duration:5.70s;animation-delay:-2.72s">
+<text x="70" y="-382" fill="#F06292" fill-opacity="0.15">ﾆ</text>
+<text x="70" y="-364" fill="#F06292" fill-opacity="0.21">ﾘ</text>
+<text x="70" y="-346" fill="#F06292" fill-opacity="0.26">3</text>
+<text x="70" y="-328" fill="#F06292" fill-opacity="0.32">6</text>
+<text x="70" y="-310" fill="#F06292" fill-opacity="0.38">ﾊ</text>
+<text x="70" y="-292" fill="#F06292" fill-opacity="0.43">ｿ</text>
+<text x="70" y="-274" fill="#F06292" fill-opacity="0.49">ﾐ</text>
+<text x="70" y="-256" fill="#F06292" fill-opacity="0.55">ｲ</text>
+<text x="70" y="-238" fill="#F06292" fill-opacity="0.60">5</text>
+<text x="70" y="-220" fill="#F06292" fill-opacity="0.66">ﾁ</text>
+<text x="70" y="-202" fill="#F06292" fill-opacity="0.72">ﾗ</text>
+<text x="70" y="-184" fill="#F06292" fill-opacity="0.77">ﾍ</text>
+<text x="70" y="-166" fill="#F06292" fill-opacity="0.83">1</text>
+<text x="70" y="-148" fill="#F06292" fill-opacity="0.89" class="b">ﾈ</text>
+<text x="70" y="-130" fill="#F06292" fill-opacity="0.94">ｷ</text>
+<text x="70" y="-112" fill="#FFE4EE">ｽ</text>
+</g>
+<g class="c" style="animation-duration:5.02s;animation-delay:-2.42s">
+<text x="90" y="-382" fill="#F06292" fill-opacity="0.15" class="b">8</text>
+<text x="90" y="-364" fill="#F06292" fill-opacity="0.20">ﾚ</text>
+<text x="90" y="-346" fill="#F06292" fill-opacity="0.26" class="b">ﾚ</text>
+<text x="90" y="-328" fill="#F06292" fill-opacity="0.31" class="b">ﾛ</text>
+<text x="90" y="-310" fill="#F06292" fill-opacity="0.36">ﾉ</text>
+<text x="90" y="-292" fill="#F06292" fill-opacity="0.42">3</text>
+<text x="90" y="-274" fill="#F06292" fill-opacity="0.47">ｼ</text>
+<text x="90" y="-256" fill="#F06292" fill-opacity="0.52">ﾙ</text>
+<text x="90" y="-238" fill="#F06292" fill-opacity="0.57">6</text>
+<text x="90" y="-220" fill="#F06292" fill-opacity="0.63">1</text>
+<text x="90" y="-202" fill="#F06292" fill-opacity="0.68">ﾊ</text>
+<text x="90" y="-184" fill="#F06292" fill-opacity="0.73">ｶ</text>
+<text x="90" y="-166" fill="#F06292" fill-opacity="0.79">ｻ</text>
+<text x="90" y="-148" fill="#F06292" fill-opacity="0.84">ｲ</text>
+<text x="90" y="-130" fill="#F06292" fill-opacity="0.89">ﾎ</text>
+<text x="90" y="-112" fill="#F06292" fill-opacity="0.95">ｺ</text>
+<text x="90" y="-94" fill="#FFE4EE">ﾗ</text>
+</g>
+<g class="c" style="animation-duration:5.02s;animation-delay:-4.93s">
+<text x="90" y="-382" fill="#F06292" fill-opacity="0.15">ﾛ</text>
+<text x="90" y="-364" fill="#F06292" fill-opacity="0.21">ｺ</text>
+<text x="90" y="-346" fill="#F06292" fill-opacity="0.27" class="b">ｹ</text>
+<text x="90" y="-328" fill="#F06292" fill-opacity="0.33">6</text>
+<text x="90" y="-310" fill="#F06292" fill-opacity="0.39" class="b">ﾚ</text>
+<text x="90" y="-292" fill="#F06292" fill-opacity="0.45">2</text>
+<text x="90" y="-274" fill="#F06292" fill-opacity="0.51">ﾌ</text>
+<text x="90" y="-256" fill="#F06292" fill-opacity="0.57">ｽ</text>
+<text x="90" y="-238" fill="#F06292" fill-opacity="0.64" class="b">ｾ</text>
+<text x="90" y="-220" fill="#F06292" fill-opacity="0.70">ｾ</text>
+<text x="90" y="-202" fill="#F06292" fill-opacity="0.76">ﾀ</text>
+<text x="90" y="-184" fill="#F06292" fill-opacity="0.82">ﾅ</text>
+<text x="90" y="-166" fill="#F06292" fill-opacity="0.88">ﾋ</text>
+<text x="90" y="-148" fill="#F06292" fill-opacity="0.94">ｴ</text>
+<text x="90" y="-130" fill="#FFE4EE">ﾇ</text>
+</g>
+<g class="c" style="animation-duration:7.54s;animation-delay:-4.99s">
+<text x="110" y="-382" fill="#F06292" fill-opacity="0.15">ﾋ</text>
+<text x="110" y="-364" fill="#F06292" fill-opacity="0.21" class="b">ﾑ</text>
+<text x="110" y="-346" fill="#F06292" fill-opacity="0.26">ｺ</text>
+<text x="110" y="-328" fill="#F06292" fill-opacity="0.32">ｲ</text>
+<text x="110" y="-310" fill="#F06292" fill-opacity="0.38">4</text>
+<text x="110" y="-292" fill="#F06292" fill-opacity="0.43">ｱ</text>
+<text x="110" y="-274" fill="#F06292" fill-opacity="0.49">ｺ</text>
+<text x="110" y="-256" fill="#F06292" fill-opacity="0.55">ﾏ</text>
+<text x="110" y="-238" fill="#F06292" fill-opacity="0.60">ｸ</text>
+<text x="110" y="-220" fill="#F06292" fill-opacity="0.66">ﾅ</text>
+<text x="110" y="-202" fill="#F06292" fill-opacity="0.72">ﾒ</text>
+<text x="110" y="-184" fill="#F06292" fill-opacity="0.77">5</text>
+<text x="110" y="-166" fill="#F06292" fill-opacity="0.83" class="b">ﾔ</text>
+<text x="110" y="-148" fill="#F06292" fill-opacity="0.89">ｽ</text>
+<text x="110" y="-130" fill="#F06292" fill-opacity="0.94" class="b">4</text>
+<text x="110" y="-112" fill="#FFE4EE">ﾍ</text>
+</g>
+<g class="c" style="animation-duration:7.54s;animation-delay:-1.23s">
+<text x="110" y="-382" fill="#F06292" fill-opacity="0.15">ｲ</text>
+<text x="110" y="-364" fill="#F06292" fill-opacity="0.21">ｵ</text>
+<text x="110" y="-346" fill="#F06292" fill-opacity="0.26">ﾘ</text>
+<text x="110" y="-328" fill="#F06292" fill-opacity="0.32">ﾗ</text>
+<text x="110" y="-310" fill="#F06292" fill-opacity="0.38">ﾝ</text>
+<text x="110" y="-292" fill="#F06292" fill-opacity="0.43">ﾑ</text>
+<text x="110" y="-274" fill="#F06292" fill-opacity="0.49">ﾏ</text>
+<text x="110" y="-256" fill="#F06292" fill-opacity="0.55">ﾀ</text>
+<text x="110" y="-238" fill="#F06292" fill-opacity="0.60">ﾁ</text>
+<text x="110" y="-220" fill="#F06292" fill-opacity="0.66">ｽ</text>
+<text x="110" y="-202" fill="#F06292" fill-opacity="0.72">ｹ</text>
+<text x="110" y="-184" fill="#F06292" fill-opacity="0.77">ﾊ</text>
+<text x="110" y="-166" fill="#F06292" fill-opacity="0.83">ｵ</text>
+<text x="110" y="-148" fill="#F06292" fill-opacity="0.89" class="b">ﾌ</text>
+<text x="110" y="-130" fill="#F06292" fill-opacity="0.94">ﾛ</text>
+<text x="110" y="-112" fill="#FFE4EE">ｸ</text>
+</g>
+<g class="c" style="animation-duration:7.54s;animation-delay:-1.16s">
+<text x="130" y="-382" fill="#F06292" fill-opacity="0.15">ﾛ</text>
+<text x="130" y="-364" fill="#F06292" fill-opacity="0.20">ﾁ</text>
+<text x="130" y="-346" fill="#F06292" fill-opacity="0.25">ﾎ</text>
+<text x="130" y="-328" fill="#F06292" fill-opacity="0.30">ｷ</text>
+<text x="130" y="-310" fill="#F06292" fill-opacity="0.35">ﾐ</text>
+<text x="130" y="-292" fill="#F06292" fill-opacity="0.40">ﾛ</text>
+<text x="130" y="-274" fill="#F06292" fill-opacity="0.45">ｻ</text>
+<text x="130" y="-256" fill="#F06292" fill-opacity="0.50">ﾑ</text>
+<text x="130" y="-238" fill="#F06292" fill-opacity="0.55">ﾋ</text>
+<text x="130" y="-220" fill="#F06292" fill-opacity="0.60" class="b">ﾅ</text>
+<text x="130" y="-202" fill="#F06292" fill-opacity="0.65" class="b">ﾈ</text>
+<text x="130" y="-184" fill="#F06292" fill-opacity="0.70">ﾔ</text>
+<text x="130" y="-166" fill="#F06292" fill-opacity="0.75" class="b">0</text>
+<text x="130" y="-148" fill="#F06292" fill-opacity="0.80">ﾆ</text>
+<text x="130" y="-130" fill="#F06292" fill-opacity="0.85">ﾃ</text>
+<text x="130" y="-112" fill="#F06292" fill-opacity="0.90" class="b">ｵ</text>
+<text x="130" y="-94" fill="#F06292" fill-opacity="0.95">5</text>
+<text x="130" y="-76" fill="#FFE4EE">ｷ</text>
+</g>
+<g class="c" style="animation-duration:7.54s;animation-delay:-4.93s">
+<text x="130" y="-382" fill="#F06292" fill-opacity="0.15">ﾁ</text>
+<text x="130" y="-364" fill="#F06292" fill-opacity="0.26">4</text>
+<text x="130" y="-346" fill="#F06292" fill-opacity="0.36" class="b">3</text>
+<text x="130" y="-328" fill="#F06292" fill-opacity="0.47">ﾌ</text>
+<text x="130" y="-310" fill="#F06292" fill-opacity="0.57">ﾜ</text>
+<text x="130" y="-292" fill="#F06292" fill-opacity="0.68">ﾁ</text>
+<text x="130" y="-274" fill="#F06292" fill-opacity="0.79">ﾓ</text>
+<text x="130" y="-256" fill="#F06292" fill-opacity="0.89">ﾕ</text>
+<text x="130" y="-238" fill="#FFE4EE">ﾅ</text>
+</g>
+<g class="c" style="animation-duration:3.90s;animation-delay:-0.22s">
+<text x="150" y="-382" fill="#F06292" fill-opacity="0.15">ﾌ</text>
+<text x="150" y="-364" fill="#F06292" fill-opacity="0.24">ﾂ</text>
+<text x="150" y="-346" fill="#F06292" fill-opacity="0.34" class="b">ﾙ</text>
+<text x="150" y="-328" fill="#F06292" fill-opacity="0.43" class="b">ﾁ</text>
+<text x="150" y="-310" fill="#F06292" fill-opacity="0.53">9</text>
+<text x="150" y="-292" fill="#F06292" fill-opacity="0.62">ﾁ</text>
+<text x="150" y="-274" fill="#F06292" fill-opacity="0.72" class="b">ﾎ</text>
+<text x="150" y="-256" fill="#F06292" fill-opacity="0.81">ﾔ</text>
+<text x="150" y="-238" fill="#F06292" fill-opacity="0.91">ﾂ</text>
+<text x="150" y="-220" fill="#FFE4EE">ｳ</text>
+</g>
+<g class="c" style="animation-duration:3.90s;animation-delay:-2.18s">
+<text x="150" y="-382" fill="#F06292" fill-opacity="0.15">0</text>
+<text x="150" y="-364" fill="#F06292" fill-opacity="0.21">ｸ</text>
+<text x="150" y="-346" fill="#F06292" fill-opacity="0.26" class="b">ﾁ</text>
+<text x="150" y="-328" fill="#F06292" fill-opacity="0.32">ｽ</text>
+<text x="150" y="-310" fill="#F06292" fill-opacity="0.38">ﾙ</text>
+<text x="150" y="-292" fill="#F06292" fill-opacity="0.43">3</text>
+<text x="150" y="-274" fill="#F06292" fill-opacity="0.49">ﾍ</text>
+<text x="150" y="-256" fill="#F06292" fill-opacity="0.55">ｼ</text>
+<text x="150" y="-238" fill="#F06292" fill-opacity="0.60" class="b">6</text>
+<text x="150" y="-220" fill="#F06292" fill-opacity="0.66" class="b">ﾁ</text>
+<text x="150" y="-202" fill="#F06292" fill-opacity="0.72">ｲ</text>
+<text x="150" y="-184" fill="#F06292" fill-opacity="0.77">ﾔ</text>
+<text x="150" y="-166" fill="#F06292" fill-opacity="0.83">ﾑ</text>
+<text x="150" y="-148" fill="#F06292" fill-opacity="0.89" class="b">ﾍ</text>
+<text x="150" y="-130" fill="#F06292" fill-opacity="0.94">7</text>
+<text x="150" y="-112" fill="#FFE4EE">ﾛ</text>
+</g>
+<g class="c" style="animation-duration:5.73s;animation-delay:-4.78s">
+<text x="170" y="-382" fill="#F06292" fill-opacity="0.15">ﾑ</text>
+<text x="170" y="-364" fill="#F06292" fill-opacity="0.22">ｾ</text>
+<text x="170" y="-346" fill="#F06292" fill-opacity="0.28">ﾆ</text>
+<text x="170" y="-328" fill="#F06292" fill-opacity="0.35">0</text>
+<text x="170" y="-310" fill="#F06292" fill-opacity="0.41">ｹ</text>
+<text x="170" y="-292" fill="#F06292" fill-opacity="0.48">ﾇ</text>
+<text x="170" y="-274" fill="#F06292" fill-opacity="0.54" class="b">8</text>
+<text x="170" y="-256" fill="#F06292" fill-opacity="0.61">ｵ</text>
+<text x="170" y="-238" fill="#F06292" fill-opacity="0.67">ﾁ</text>
+<text x="170" y="-220" fill="#F06292" fill-opacity="0.74" class="b">ｴ</text>
+<text x="170" y="-202" fill="#F06292" fill-opacity="0.80">8</text>
+<text x="170" y="-184" fill="#F06292" fill-opacity="0.87">ﾑ</text>
+<text x="170" y="-166" fill="#F06292" fill-opacity="0.93">ﾃ</text>
+<text x="170" y="-148" fill="#FFE4EE">ﾝ</text>
+</g>
+<g class="c" style="animation-duration:5.73s;animation-delay:-1.92s">
+<text x="170" y="-382" fill="#F06292" fill-opacity="0.15">ｳ</text>
+<text x="170" y="-364" fill="#F06292" fill-opacity="0.23">ｻ</text>
+<text x="170" y="-346" fill="#F06292" fill-opacity="0.30">ｱ</text>
+<text x="170" y="-328" fill="#F06292" fill-opacity="0.38">ﾆ</text>
+<text x="170" y="-310" fill="#F06292" fill-opacity="0.46">ﾔ</text>
+<text x="170" y="-292" fill="#F06292" fill-opacity="0.54">ｳ</text>
+<text x="170" y="-274" fill="#F06292" fill-opacity="0.61">ﾄ</text>
+<text x="170" y="-256" fill="#F06292" fill-opacity="0.69" class="b">ｼ</text>
+<text x="170" y="-238" fill="#F06292" fill-opacity="0.77" class="b">ﾉ</text>
+<text x="170" y="-220" fill="#F06292" fill-opacity="0.85">ﾂ</text>
+<text x="170" y="-202" fill="#F06292" fill-opacity="0.92">ｽ</text>
+<text x="170" y="-184" fill="#FFE4EE">4</text>
+</g>
+<g class="c" style="animation-duration:3.52s;animation-delay:-0.93s">
+<text x="190" y="-382" fill="#F06292" fill-opacity="0.15">ｺ</text>
+<text x="190" y="-364" fill="#F06292" fill-opacity="0.26">ｳ</text>
+<text x="190" y="-346" fill="#F06292" fill-opacity="0.36">ﾄ</text>
+<text x="190" y="-328" fill="#F06292" fill-opacity="0.47" class="b">ｿ</text>
+<text x="190" y="-310" fill="#F06292" fill-opacity="0.57">ﾒ</text>
+<text x="190" y="-292" fill="#F06292" fill-opacity="0.68">ｺ</text>
+<text x="190" y="-274" fill="#F06292" fill-opacity="0.79">0</text>
+<text x="190" y="-256" fill="#F06292" fill-opacity="0.89">ﾗ</text>
+<text x="190" y="-238" fill="#FFE4EE">ﾅ</text>
+</g>
+<g class="c" style="animation-duration:3.52s;animation-delay:-2.69s">
+<text x="190" y="-382" fill="#F06292" fill-opacity="0.15">ｺ</text>
+<text x="190" y="-364" fill="#F06292" fill-opacity="0.21">ﾘ</text>
+<text x="190" y="-346" fill="#F06292" fill-opacity="0.27">ｳ</text>
+<text x="190" y="-328" fill="#F06292" fill-opacity="0.33">0</text>
+<text x="190" y="-310" fill="#F06292" fill-opacity="0.39">ﾙ</text>
+<text x="190" y="-292" fill="#F06292" fill-opacity="0.45">ﾝ</text>
+<text x="190" y="-274" fill="#F06292" fill-opacity="0.51">ｹ</text>
+<text x="190" y="-256" fill="#F06292" fill-opacity="0.57">3</text>
+<text x="190" y="-238" fill="#F06292" fill-opacity="0.64">8</text>
+<text x="190" y="-220" fill="#F06292" fill-opacity="0.70">ｲ</text>
+<text x="190" y="-202" fill="#F06292" fill-opacity="0.76">ﾖ</text>
+<text x="190" y="-184" fill="#F06292" fill-opacity="0.82">0</text>
+<text x="190" y="-166" fill="#F06292" fill-opacity="0.88">ﾝ</text>
+<text x="190" y="-148" fill="#F06292" fill-opacity="0.94" class="b">ｶ</text>
+<text x="190" y="-130" fill="#FFE4EE">ｹ</text>
+</g>
+<g class="c" style="animation-duration:6.37s;animation-delay:-6.11s">
+<text x="210" y="-382" fill="#F06292" fill-opacity="0.15">8</text>
+<text x="210" y="-364" fill="#F06292" fill-opacity="0.22">ｴ</text>
+<text x="210" y="-346" fill="#F06292" fill-opacity="0.28">ﾙ</text>
+<text x="210" y="-328" fill="#F06292" fill-opacity="0.35">ﾀ</text>
+<text x="210" y="-310" fill="#F06292" fill-opacity="0.41">ｱ</text>
+<text x="210" y="-292" fill="#F06292" fill-opacity="0.48">ｵ</text>
+<text x="210" y="-274" fill="#F06292" fill-opacity="0.54">ﾑ</text>
+<text x="210" y="-256" fill="#F06292" fill-opacity="0.61">ｶ</text>
+<text x="210" y="-238" fill="#F06292" fill-opacity="0.67">ｵ</text>
+<text x="210" y="-220" fill="#F06292" fill-opacity="0.74">ﾏ</text>
+<text x="210" y="-202" fill="#F06292" fill-opacity="0.80">ｵ</text>
+<text x="210" y="-184" fill="#F06292" fill-opacity="0.87">ﾀ</text>
+<text x="210" y="-166" fill="#F06292" fill-opacity="0.93">ｾ</text>
+<text x="210" y="-148" fill="#FFE4EE">ﾚ</text>
+</g>
+<g class="c" style="animation-duration:6.37s;animation-delay:-2.93s">
+<text x="210" y="-382" fill="#F06292" fill-opacity="0.15">ﾐ</text>
+<text x="210" y="-364" fill="#F06292" fill-opacity="0.21">ｵ</text>
+<text x="210" y="-346" fill="#F06292" fill-opacity="0.27">ﾜ</text>
+<text x="210" y="-328" fill="#F06292" fill-opacity="0.33">ｳ</text>
+<text x="210" y="-310" fill="#F06292" fill-opacity="0.39">ﾚ</text>
+<text x="210" y="-292" fill="#F06292" fill-opacity="0.45" class="b">ﾗ</text>
+<text x="210" y="-274" fill="#F06292" fill-opacity="0.51">ﾁ</text>
+<text x="210" y="-256" fill="#F06292" fill-opacity="0.57">ﾝ</text>
+<text x="210" y="-238" fill="#F06292" fill-opacity="0.64" class="b">ﾕ</text>
+<text x="210" y="-220" fill="#F06292" fill-opacity="0.70" class="b">ﾏ</text>
+<text x="210" y="-202" fill="#F06292" fill-opacity="0.76">ﾂ</text>
+<text x="210" y="-184" fill="#F06292" fill-opacity="0.82">ｷ</text>
+<text x="210" y="-166" fill="#F06292" fill-opacity="0.88">ﾜ</text>
+<text x="210" y="-148" fill="#F06292" fill-opacity="0.94">0</text>
+<text x="210" y="-130" fill="#FFE4EE">ﾎ</text>
+</g>
+<g class="c" style="animation-duration:5.60s;animation-delay:-4.29s">
+<text x="230" y="-382" fill="#F06292" fill-opacity="0.15">ｽ</text>
+<text x="230" y="-364" fill="#F06292" fill-opacity="0.21">ｶ</text>
+<text x="230" y="-346" fill="#F06292" fill-opacity="0.26">ｲ</text>
+<text x="230" y="-328" fill="#F06292" fill-opacity="0.32">ｵ</text>
+<text x="230" y="-310" fill="#F06292" fill-opacity="0.38">ﾍ</text>
+<text x="230" y="-292" fill="#F06292" fill-opacity="0.43">ﾉ</text>
+<text x="230" y="-274" fill="#F06292" fill-opacity="0.49" class="b">ｾ</text>
+<text x="230" y="-256" fill="#F06292" fill-opacity="0.55" class="b">ｶ</text>
+<text x="230" y="-238" fill="#F06292" fill-opacity="0.60">ﾒ</text>
+<text x="230" y="-220" fill="#F06292" fill-opacity="0.66" class="b">ﾈ</text>
+<text x="230" y="-202" fill="#F06292" fill-opacity="0.72">7</text>
+<text x="230" y="-184" fill="#F06292" fill-opacity="0.77">ﾂ</text>
+<text x="230" y="-166" fill="#F06292" fill-opacity="0.83">0</text>
+<text x="230" y="-148" fill="#F06292" fill-opacity="0.89">ﾐ</text>
+<text x="230" y="-130" fill="#F06292" fill-opacity="0.94">ﾐ</text>
+<text x="230" y="-112" fill="#FFE4EE">ｻ</text>
+</g>
+<g class="c" style="animation-duration:5.60s;animation-delay:-1.50s">
+<text x="230" y="-382" fill="#F06292" fill-opacity="0.15">ﾐ</text>
+<text x="230" y="-364" fill="#F06292" fill-opacity="0.27">ﾊ</text>
+<text x="230" y="-346" fill="#F06292" fill-opacity="0.39">ｺ</text>
+<text x="230" y="-328" fill="#F06292" fill-opacity="0.51">ﾉ</text>
+<text x="230" y="-310" fill="#F06292" fill-opacity="0.64">8</text>
+<text x="230" y="-292" fill="#F06292" fill-opacity="0.76">ﾅ</text>
+<text x="230" y="-274" fill="#F06292" fill-opacity="0.88">8</text>
+<text x="230" y="-256" fill="#FFE4EE">ｽ</text>
+</g>
+<g class="c" style="animation-duration:6.71s;animation-delay:-6.05s">
+<text x="250" y="-382" fill="#F06292" fill-opacity="0.15">ﾁ</text>
+<text x="250" y="-364" fill="#F06292" fill-opacity="0.23">ﾊ</text>
+<text x="250" y="-346" fill="#F06292" fill-opacity="0.30" class="b">ﾖ</text>
+<text x="250" y="-328" fill="#F06292" fill-opacity="0.38">ﾌ</text>
+<text x="250" y="-310" fill="#F06292" fill-opacity="0.46" class="b">9</text>
+<text x="250" y="-292" fill="#F06292" fill-opacity="0.54" class="b">ｷ</text>
+<text x="250" y="-274" fill="#F06292" fill-opacity="0.61">ﾛ</text>
+<text x="250" y="-256" fill="#F06292" fill-opacity="0.69">ｺ</text>
+<text x="250" y="-238" fill="#F06292" fill-opacity="0.77">ﾂ</text>
+<text x="250" y="-220" fill="#F06292" fill-opacity="0.85">ﾅ</text>
+<text x="250" y="-202" fill="#F06292" fill-opacity="0.92">ﾈ</text>
+<text x="250" y="-184" fill="#FFE4EE">ﾌ</text>
+</g>
+<g class="c" style="animation-duration:6.71s;animation-delay:-2.69s">
+<text x="250" y="-382" fill="#F06292" fill-opacity="0.15">6</text>
+<text x="250" y="-364" fill="#F06292" fill-opacity="0.27">ﾊ</text>
+<text x="250" y="-346" fill="#F06292" fill-opacity="0.39">ﾔ</text>
+<text x="250" y="-328" fill="#F06292" fill-opacity="0.51" class="b">1</text>
+<text x="250" y="-310" fill="#F06292" fill-opacity="0.64">1</text>
+<text x="250" y="-292" fill="#F06292" fill-opacity="0.76">ﾘ</text>
+<text x="250" y="-274" fill="#F06292" fill-opacity="0.88">ﾚ</text>
+<text x="250" y="-256" fill="#FFE4EE">ﾐ</text>
+</g>
+<g class="c" style="animation-duration:3.72s;animation-delay:-3.45s">
+<text x="270" y="-382" fill="#F06292" fill-opacity="0.15">ｻ</text>
+<text x="270" y="-364" fill="#F06292" fill-opacity="0.24">ﾆ</text>
+<text x="270" y="-346" fill="#F06292" fill-opacity="0.34">ﾁ</text>
+<text x="270" y="-328" fill="#F06292" fill-opacity="0.43">ﾚ</text>
+<text x="270" y="-310" fill="#F06292" fill-opacity="0.53">ﾚ</text>
+<text x="270" y="-292" fill="#F06292" fill-opacity="0.62">ﾏ</text>
+<text x="270" y="-274" fill="#F06292" fill-opacity="0.72" class="b">ﾊ</text>
+<text x="270" y="-256" fill="#F06292" fill-opacity="0.81">ﾚ</text>
+<text x="270" y="-238" fill="#F06292" fill-opacity="0.91">ｾ</text>
+<text x="270" y="-220" fill="#FFE4EE">6</text>
+</g>
+<g class="c" style="animation-duration:3.72s;animation-delay:-1.59s">
+<text x="270" y="-382" fill="#F06292" fill-opacity="0.15">ﾔ</text>
+<text x="270" y="-364" fill="#F06292" fill-opacity="0.21">ﾆ</text>
+<text x="270" y="-346" fill="#F06292" fill-opacity="0.27">ﾍ</text>
+<text x="270" y="-328" fill="#F06292" fill-opacity="0.33">ﾔ</text>
+<text x="270" y="-310" fill="#F06292" fill-opacity="0.39">ｶ</text>
+<text x="270" y="-292" fill="#F06292" fill-opacity="0.45" class="b">ﾔ</text>
+<text x="270" y="-274" fill="#F06292" fill-opacity="0.51">ﾀ</text>
+<text x="270" y="-256" fill="#F06292" fill-opacity="0.57">6</text>
+<text x="270" y="-238" fill="#F06292" fill-opacity="0.64">ｲ</text>
+<text x="270" y="-220" fill="#F06292" fill-opacity="0.70">ﾋ</text>
+<text x="270" y="-202" fill="#F06292" fill-opacity="0.76">2</text>
+<text x="270" y="-184" fill="#F06292" fill-opacity="0.82">ﾉ</text>
+<text x="270" y="-166" fill="#F06292" fill-opacity="0.88" class="b">3</text>
+<text x="270" y="-148" fill="#F06292" fill-opacity="0.94">ﾂ</text>
+<text x="270" y="-130" fill="#FFE4EE">ﾈ</text>
+</g>
+<g class="c" style="animation-duration:4.07s;animation-delay:-2.05s">
+<text x="290" y="-382" fill="#F06292" fill-opacity="0.15">5</text>
+<text x="290" y="-364" fill="#F06292" fill-opacity="0.20" class="b">ｾ</text>
+<text x="290" y="-346" fill="#F06292" fill-opacity="0.25">ﾀ</text>
+<text x="290" y="-328" fill="#F06292" fill-opacity="0.30">ﾚ</text>
+<text x="290" y="-310" fill="#F06292" fill-opacity="0.35">ﾄ</text>
+<text x="290" y="-292" fill="#F06292" fill-opacity="0.40" class="b">ｲ</text>
+<text x="290" y="-274" fill="#F06292" fill-opacity="0.45">ﾌ</text>
+<text x="290" y="-256" fill="#F06292" fill-opacity="0.50">6</text>
+<text x="290" y="-238" fill="#F06292" fill-opacity="0.55">ﾖ</text>
+<text x="290" y="-220" fill="#F06292" fill-opacity="0.60">ｵ</text>
+<text x="290" y="-202" fill="#F06292" fill-opacity="0.65">7</text>
+<text x="290" y="-184" fill="#F06292" fill-opacity="0.70">ﾎ</text>
+<text x="290" y="-166" fill="#F06292" fill-opacity="0.75">ﾀ</text>
+<text x="290" y="-148" fill="#F06292" fill-opacity="0.80">ｿ</text>
+<text x="290" y="-130" fill="#F06292" fill-opacity="0.85">ﾒ</text>
+<text x="290" y="-112" fill="#F06292" fill-opacity="0.90">ｷ</text>
+<text x="290" y="-94" fill="#F06292" fill-opacity="0.95">1</text>
+<text x="290" y="-76" fill="#FFE4EE">9</text>
+</g>
+<g class="c" style="animation-duration:4.07s;animation-delay:-0.01s">
+<text x="290" y="-382" fill="#F06292" fill-opacity="0.15">ｶ</text>
+<text x="290" y="-364" fill="#F06292" fill-opacity="0.21" class="b">ｳ</text>
+<text x="290" y="-346" fill="#F06292" fill-opacity="0.27">ｹ</text>
+<text x="290" y="-328" fill="#F06292" fill-opacity="0.33">ｳ</text>
+<text x="290" y="-310" fill="#F06292" fill-opacity="0.39">ﾄ</text>
+<text x="290" y="-292" fill="#F06292" fill-opacity="0.45">ﾙ</text>
+<text x="290" y="-274" fill="#F06292" fill-opacity="0.51">ﾙ</text>
+<text x="290" y="-256" fill="#F06292" fill-opacity="0.57" class="b">3</text>
+<text x="290" y="-238" fill="#F06292" fill-opacity="0.64">ｵ</text>
+<text x="290" y="-220" fill="#F06292" fill-opacity="0.70">ﾖ</text>
+<text x="290" y="-202" fill="#F06292" fill-opacity="0.76">ﾁ</text>
+<text x="290" y="-184" fill="#F06292" fill-opacity="0.82" class="b">ﾗ</text>
+<text x="290" y="-166" fill="#F06292" fill-opacity="0.88">ﾓ</text>
+<text x="290" y="-148" fill="#F06292" fill-opacity="0.94">ﾎ</text>
+<text x="290" y="-130" fill="#FFE4EE">ﾅ</text>
+</g>
+<g class="c" style="animation-duration:6.40s;animation-delay:-5.66s">
+<text x="310" y="-382" fill="#F06292" fill-opacity="0.15">ﾒ</text>
+<text x="310" y="-364" fill="#F06292" fill-opacity="0.21" class="b">ﾀ</text>
+<text x="310" y="-346" fill="#F06292" fill-opacity="0.27">ﾋ</text>
+<text x="310" y="-328" fill="#F06292" fill-opacity="0.33" class="b">ﾄ</text>
+<text x="310" y="-310" fill="#F06292" fill-opacity="0.39">ｽ</text>
+<text x="310" y="-292" fill="#F06292" fill-opacity="0.45">ﾜ</text>
+<text x="310" y="-274" fill="#F06292" fill-opacity="0.51">ｶ</text>
+<text x="310" y="-256" fill="#F06292" fill-opacity="0.57">ﾛ</text>
+<text x="310" y="-238" fill="#F06292" fill-opacity="0.64">ﾈ</text>
+<text x="310" y="-220" fill="#F06292" fill-opacity="0.70">ｳ</text>
+<text x="310" y="-202" fill="#F06292" fill-opacity="0.76">0</text>
+<text x="310" y="-184" fill="#F06292" fill-opacity="0.82">ﾜ</text>
+<text x="310" y="-166" fill="#F06292" fill-opacity="0.88">ｱ</text>
+<text x="310" y="-148" fill="#F06292" fill-opacity="0.94">2</text>
+<text x="310" y="-130" fill="#FFE4EE">ｵ</text>
+</g>
+<g class="c" style="animation-duration:6.40s;animation-delay:-2.46s">
+<text x="310" y="-382" fill="#F06292" fill-opacity="0.15">ﾐ</text>
+<text x="310" y="-364" fill="#F06292" fill-opacity="0.23">ﾄ</text>
+<text x="310" y="-346" fill="#F06292" fill-opacity="0.32">ｽ</text>
+<text x="310" y="-328" fill="#F06292" fill-opacity="0.41">ｿ</text>
+<text x="310" y="-310" fill="#F06292" fill-opacity="0.49" class="b">ﾃ</text>
+<text x="310" y="-292" fill="#F06292" fill-opacity="0.57">ﾘ</text>
+<text x="310" y="-274" fill="#F06292" fill-opacity="0.66">ｼ</text>
+<text x="310" y="-256" fill="#F06292" fill-opacity="0.74">ﾐ</text>
+<text x="310" y="-238" fill="#F06292" fill-opacity="0.83" class="b">ﾛ</text>
+<text x="310" y="-220" fill="#F06292" fill-opacity="0.92" class="b">ﾗ</text>
+<text x="310" y="-202" fill="#FFE4EE">ﾊ</text>
+</g>
+<g class="c" style="animation-duration:3.74s;animation-delay:-0.09s">
+<text x="330" y="-382" fill="#F06292" fill-opacity="0.15">ｺ</text>
+<text x="330" y="-364" fill="#F06292" fill-opacity="0.20" class="b">0</text>
+<text x="330" y="-346" fill="#F06292" fill-opacity="0.26">ﾊ</text>
+<text x="330" y="-328" fill="#F06292" fill-opacity="0.31">0</text>
+<text x="330" y="-310" fill="#F06292" fill-opacity="0.36" class="b">1</text>
+<text x="330" y="-292" fill="#F06292" fill-opacity="0.42">ｶ</text>
+<text x="330" y="-274" fill="#F06292" fill-opacity="0.47">ﾆ</text>
+<text x="330" y="-256" fill="#F06292" fill-opacity="0.52">ﾚ</text>
+<text x="330" y="-238" fill="#F06292" fill-opacity="0.57">2</text>
+<text x="330" y="-220" fill="#F06292" fill-opacity="0.63">ﾄ</text>
+<text x="330" y="-202" fill="#F06292" fill-opacity="0.68">ﾉ</text>
+<text x="330" y="-184" fill="#F06292" fill-opacity="0.73">ﾆ</text>
+<text x="330" y="-166" fill="#F06292" fill-opacity="0.79" class="b">ｷ</text>
+<text x="330" y="-148" fill="#F06292" fill-opacity="0.84" class="b">ﾂ</text>
+<text x="330" y="-130" fill="#F06292" fill-opacity="0.89">ﾋ</text>
+<text x="330" y="-112" fill="#F06292" fill-opacity="0.95">ｸ</text>
+<text x="330" y="-94" fill="#FFE4EE">3</text>
+</g>
+<g class="c" style="animation-duration:3.74s;animation-delay:-1.96s">
+<text x="330" y="-382" fill="#F06292" fill-opacity="0.15">ﾉ</text>
+<text x="330" y="-364" fill="#F06292" fill-opacity="0.23">7</text>
+<text x="330" y="-346" fill="#F06292" fill-opacity="0.32">6</text>
+<text x="330" y="-328" fill="#F06292" fill-opacity="0.41">ｴ</text>
+<text x="330" y="-310" fill="#F06292" fill-opacity="0.49">ｽ</text>
+<text x="330" y="-292" fill="#F06292" fill-opacity="0.57">ﾍ</text>
+<text x="330" y="-274" fill="#F06292" fill-opacity="0.66">ﾈ</text>
+<text x="330" y="-256" fill="#F06292" fill-opacity="0.74" class="b">ﾏ</text>
+<text x="330" y="-238" fill="#F06292" fill-opacity="0.83">ﾋ</text>
+<text x="330" y="-220" fill="#F06292" fill-opacity="0.92">ﾙ</text>
+<text x="330" y="-202" fill="#FFE4EE">ｳ</text>
+</g>
+<g class="c" style="animation-duration:5.19s;animation-delay:-2.41s">
+<text x="350" y="-382" fill="#F06292" fill-opacity="0.15">ﾁ</text>
+<text x="350" y="-364" fill="#F06292" fill-opacity="0.27">ｵ</text>
+<text x="350" y="-346" fill="#F06292" fill-opacity="0.39">ﾆ</text>
+<text x="350" y="-328" fill="#F06292" fill-opacity="0.51">ﾆ</text>
+<text x="350" y="-310" fill="#F06292" fill-opacity="0.64" class="b">ﾘ</text>
+<text x="350" y="-292" fill="#F06292" fill-opacity="0.76">2</text>
+<text x="350" y="-274" fill="#F06292" fill-opacity="0.88">ﾅ</text>
+<text x="350" y="-256" fill="#FFE4EE">ﾄ</text>
+</g>
+<g class="c" style="animation-duration:5.19s;animation-delay:-5.00s">
+<text x="350" y="-382" fill="#F06292" fill-opacity="0.15">1</text>
+<text x="350" y="-364" fill="#F06292" fill-opacity="0.27">6</text>
+<text x="350" y="-346" fill="#F06292" fill-opacity="0.39" class="b">ｵ</text>
+<text x="350" y="-328" fill="#F06292" fill-opacity="0.51" class="b">ｿ</text>
+<text x="350" y="-310" fill="#F06292" fill-opacity="0.64">0</text>
+<text x="350" y="-292" fill="#F06292" fill-opacity="0.76">4</text>
+<text x="350" y="-274" fill="#F06292" fill-opacity="0.88">ﾁ</text>
+<text x="350" y="-256" fill="#FFE4EE">7</text>
+</g>
+<g class="c" style="animation-duration:5.72s;animation-delay:-5.31s">
+<text x="370" y="-382" fill="#F06292" fill-opacity="0.15">ｱ</text>
+<text x="370" y="-364" fill="#F06292" fill-opacity="0.24">2</text>
+<text x="370" y="-346" fill="#F06292" fill-opacity="0.34">ﾝ</text>
+<text x="370" y="-328" fill="#F06292" fill-opacity="0.43">ﾗ</text>
+<text x="370" y="-310" fill="#F06292" fill-opacity="0.53">ﾅ</text>
+<text x="370" y="-292" fill="#F06292" fill-opacity="0.62">5</text>
+<text x="370" y="-274" fill="#F06292" fill-opacity="0.72">ｶ</text>
+<text x="370" y="-256" fill="#F06292" fill-opacity="0.81">ﾊ</text>
+<text x="370" y="-238" fill="#F06292" fill-opacity="0.91">ﾀ</text>
+<text x="370" y="-220" fill="#FFE4EE">ﾚ</text>
+</g>
+<g class="c" style="animation-duration:5.72s;animation-delay:-2.45s">
+<text x="370" y="-382" fill="#F06292" fill-opacity="0.15">ﾏ</text>
+<text x="370" y="-364" fill="#F06292" fill-opacity="0.27">ﾅ</text>
+<text x="370" y="-346" fill="#F06292" fill-opacity="0.39">ﾌ</text>
+<text x="370" y="-328" fill="#F06292" fill-opacity="0.51">ｵ</text>
+<text x="370" y="-310" fill="#F06292" fill-opacity="0.64">ｶ</text>
+<text x="370" y="-292" fill="#F06292" fill-opacity="0.76">ﾋ</text>
+<text x="370" y="-274" fill="#F06292" fill-opacity="0.88">0</text>
+<text x="370" y="-256" fill="#FFE4EE">ｼ</text>
+</g>
+<g class="c" style="animation-duration:4.55s;animation-delay:-1.90s">
+<text x="390" y="-382" fill="#F06292" fill-opacity="0.15">ﾜ</text>
+<text x="390" y="-364" fill="#F06292" fill-opacity="0.20">ﾓ</text>
+<text x="390" y="-346" fill="#F06292" fill-opacity="0.26">ﾛ</text>
+<text x="390" y="-328" fill="#F06292" fill-opacity="0.31">4</text>
+<text x="390" y="-310" fill="#F06292" fill-opacity="0.36">ﾃ</text>
+<text x="390" y="-292" fill="#F06292" fill-opacity="0.42">ﾂ</text>
+<text x="390" y="-274" fill="#F06292" fill-opacity="0.47">2</text>
+<text x="390" y="-256" fill="#F06292" fill-opacity="0.52">ﾍ</text>
+<text x="390" y="-238" fill="#F06292" fill-opacity="0.57">ﾀ</text>
+<text x="390" y="-220" fill="#F06292" fill-opacity="0.63">ﾃ</text>
+<text x="390" y="-202" fill="#F06292" fill-opacity="0.68">ﾖ</text>
+<text x="390" y="-184" fill="#F06292" fill-opacity="0.73">ｵ</text>
+<text x="390" y="-166" fill="#F06292" fill-opacity="0.79">ﾀ</text>
+<text x="390" y="-148" fill="#F06292" fill-opacity="0.84">ｿ</text>
+<text x="390" y="-130" fill="#F06292" fill-opacity="0.89">ｷ</text>
+<text x="390" y="-112" fill="#F06292" fill-opacity="0.95" class="b">ｳ</text>
+<text x="390" y="-94" fill="#FFE4EE">ﾏ</text>
+</g>
+<g class="c" style="animation-duration:4.55s;animation-delay:-4.18s">
+<text x="390" y="-382" fill="#F06292" fill-opacity="0.15">8</text>
+<text x="390" y="-364" fill="#F06292" fill-opacity="0.23" class="b">ﾈ</text>
+<text x="390" y="-346" fill="#F06292" fill-opacity="0.32">ﾃ</text>
+<text x="390" y="-328" fill="#F06292" fill-opacity="0.41">ｴ</text>
+<text x="390" y="-310" fill="#F06292" fill-opacity="0.49">7</text>
+<text x="390" y="-292" fill="#F06292" fill-opacity="0.57">ｵ</text>
+<text x="390" y="-274" fill="#F06292" fill-opacity="0.66">ｼ</text>
+<text x="390" y="-256" fill="#F06292" fill-opacity="0.74">ﾁ</text>
+<text x="390" y="-238" fill="#F06292" fill-opacity="0.83">ﾛ</text>
+<text x="390" y="-220" fill="#F06292" fill-opacity="0.92">ｷ</text>
+<text x="390" y="-202" fill="#FFE4EE">0</text>
+</g>
+<g class="c" style="animation-duration:6.29s;animation-delay:-1.37s">
+<text x="410" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾆ</text>
+<text x="410" y="-364" fill="#F06292" fill-opacity="0.22">ｾ</text>
+<text x="410" y="-346" fill="#F06292" fill-opacity="0.29">ｳ</text>
+<text x="410" y="-328" fill="#F06292" fill-opacity="0.36">ﾚ</text>
+<text x="410" y="-310" fill="#F06292" fill-opacity="0.43" class="b">7</text>
+<text x="410" y="-292" fill="#F06292" fill-opacity="0.50">ﾅ</text>
+<text x="410" y="-274" fill="#F06292" fill-opacity="0.57">ﾈ</text>
+<text x="410" y="-256" fill="#F06292" fill-opacity="0.65" class="b">ﾄ</text>
+<text x="410" y="-238" fill="#F06292" fill-opacity="0.72">ｳ</text>
+<text x="410" y="-220" fill="#F06292" fill-opacity="0.79">ﾔ</text>
+<text x="410" y="-202" fill="#F06292" fill-opacity="0.86" class="b">ﾋ</text>
+<text x="410" y="-184" fill="#F06292" fill-opacity="0.93">ﾊ</text>
+<text x="410" y="-166" fill="#FFE4EE">ｺ</text>
+</g>
+<g class="c" style="animation-duration:6.29s;animation-delay:-4.51s">
+<text x="410" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾓ</text>
+<text x="410" y="-364" fill="#F06292" fill-opacity="0.20">ｻ</text>
+<text x="410" y="-346" fill="#F06292" fill-opacity="0.25">ﾂ</text>
+<text x="410" y="-328" fill="#F06292" fill-opacity="0.30">ﾃ</text>
+<text x="410" y="-310" fill="#F06292" fill-opacity="0.35">ﾋ</text>
+<text x="410" y="-292" fill="#F06292" fill-opacity="0.40">ﾄ</text>
+<text x="410" y="-274" fill="#F06292" fill-opacity="0.45">ﾇ</text>
+<text x="410" y="-256" fill="#F06292" fill-opacity="0.50">ｲ</text>
+<text x="410" y="-238" fill="#F06292" fill-opacity="0.55">6</text>
+<text x="410" y="-220" fill="#F06292" fill-opacity="0.60">ｽ</text>
+<text x="410" y="-202" fill="#F06292" fill-opacity="0.65">ﾊ</text>
+<text x="410" y="-184" fill="#F06292" fill-opacity="0.70">ｱ</text>
+<text x="410" y="-166" fill="#F06292" fill-opacity="0.75">ｻ</text>
+<text x="410" y="-148" fill="#F06292" fill-opacity="0.80" class="b">7</text>
+<text x="410" y="-130" fill="#F06292" fill-opacity="0.85">ﾕ</text>
+<text x="410" y="-112" fill="#F06292" fill-opacity="0.90">ﾎ</text>
+<text x="410" y="-94" fill="#F06292" fill-opacity="0.95" class="b">ｹ</text>
+<text x="410" y="-76" fill="#FFE4EE">ﾔ</text>
+</g>
+<g class="c" style="animation-duration:4.14s;animation-delay:-3.34s">
+<text x="430" y="-382" fill="#F06292" fill-opacity="0.15">ｶ</text>
+<text x="430" y="-364" fill="#F06292" fill-opacity="0.22">ﾈ</text>
+<text x="430" y="-346" fill="#F06292" fill-opacity="0.28" class="b">ｻ</text>
+<text x="430" y="-328" fill="#F06292" fill-opacity="0.35">ﾃ</text>
+<text x="430" y="-310" fill="#F06292" fill-opacity="0.41">ｻ</text>
+<text x="430" y="-292" fill="#F06292" fill-opacity="0.48">ｷ</text>
+<text x="430" y="-274" fill="#F06292" fill-opacity="0.54">3</text>
+<text x="430" y="-256" fill="#F06292" fill-opacity="0.61">6</text>
+<text x="430" y="-238" fill="#F06292" fill-opacity="0.67">ｹ</text>
+<text x="430" y="-220" fill="#F06292" fill-opacity="0.74">ｳ</text>
+<text x="430" y="-202" fill="#F06292" fill-opacity="0.80">ﾏ</text>
+<text x="430" y="-184" fill="#F06292" fill-opacity="0.87">ﾗ</text>
+<text x="430" y="-166" fill="#F06292" fill-opacity="0.93" class="b">ﾉ</text>
+<text x="430" y="-148" fill="#FFE4EE">0</text>
+</g>
+<g class="c" style="animation-duration:4.14s;animation-delay:-1.27s">
+<text x="430" y="-382" fill="#F06292" fill-opacity="0.15">ﾝ</text>
+<text x="430" y="-364" fill="#F06292" fill-opacity="0.20">ｻ</text>
+<text x="430" y="-346" fill="#F06292" fill-opacity="0.26">9</text>
+<text x="430" y="-328" fill="#F06292" fill-opacity="0.31">ﾊ</text>
+<text x="430" y="-310" fill="#F06292" fill-opacity="0.36">ｽ</text>
+<text x="430" y="-292" fill="#F06292" fill-opacity="0.42">ｼ</text>
+<text x="430" y="-274" fill="#F06292" fill-opacity="0.47">ｳ</text>
+<text x="430" y="-256" fill="#F06292" fill-opacity="0.52">ﾒ</text>
+<text x="430" y="-238" fill="#F06292" fill-opacity="0.57" class="b">ﾇ</text>
+<text x="430" y="-220" fill="#F06292" fill-opacity="0.63">ﾀ</text>
+<text x="430" y="-202" fill="#F06292" fill-opacity="0.68">7</text>
+<text x="430" y="-184" fill="#F06292" fill-opacity="0.73">ｳ</text>
+<text x="430" y="-166" fill="#F06292" fill-opacity="0.79">8</text>
+<text x="430" y="-148" fill="#F06292" fill-opacity="0.84">ｳ</text>
+<text x="430" y="-130" fill="#F06292" fill-opacity="0.89" class="b">ﾅ</text>
+<text x="430" y="-112" fill="#F06292" fill-opacity="0.95">ﾗ</text>
+<text x="430" y="-94" fill="#FFE4EE">9</text>
+</g>
+<g class="c" style="animation-duration:6.32s;animation-delay:-1.94s">
+<text x="450" y="-382" fill="#F06292" fill-opacity="0.15">ﾄ</text>
+<text x="450" y="-364" fill="#F06292" fill-opacity="0.22">ﾌ</text>
+<text x="450" y="-346" fill="#F06292" fill-opacity="0.28">ﾈ</text>
+<text x="450" y="-328" fill="#F06292" fill-opacity="0.35">ﾍ</text>
+<text x="450" y="-310" fill="#F06292" fill-opacity="0.41">ｱ</text>
+<text x="450" y="-292" fill="#F06292" fill-opacity="0.48">ﾐ</text>
+<text x="450" y="-274" fill="#F06292" fill-opacity="0.54">ﾍ</text>
+<text x="450" y="-256" fill="#F06292" fill-opacity="0.61">4</text>
+<text x="450" y="-238" fill="#F06292" fill-opacity="0.67">8</text>
+<text x="450" y="-220" fill="#F06292" fill-opacity="0.74">ﾏ</text>
+<text x="450" y="-202" fill="#F06292" fill-opacity="0.80" class="b">ｵ</text>
+<text x="450" y="-184" fill="#F06292" fill-opacity="0.87">ﾌ</text>
+<text x="450" y="-166" fill="#F06292" fill-opacity="0.93">6</text>
+<text x="450" y="-148" fill="#FFE4EE">ﾑ</text>
+</g>
+<g class="c" style="animation-duration:6.32s;animation-delay:-5.10s">
+<text x="450" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ｳ</text>
+<text x="450" y="-364" fill="#F06292" fill-opacity="0.20" class="b">ｹ</text>
+<text x="450" y="-346" fill="#F06292" fill-opacity="0.25">1</text>
+<text x="450" y="-328" fill="#F06292" fill-opacity="0.30">1</text>
+<text x="450" y="-310" fill="#F06292" fill-opacity="0.35">ｴ</text>
+<text x="450" y="-292" fill="#F06292" fill-opacity="0.40">ﾉ</text>
+<text x="450" y="-274" fill="#F06292" fill-opacity="0.45" class="b">5</text>
+<text x="450" y="-256" fill="#F06292" fill-opacity="0.50" class="b">9</text>
+<text x="450" y="-238" fill="#F06292" fill-opacity="0.55">ﾘ</text>
+<text x="450" y="-220" fill="#F06292" fill-opacity="0.60" class="b">7</text>
+<text x="450" y="-202" fill="#F06292" fill-opacity="0.65">ｹ</text>
+<text x="450" y="-184" fill="#F06292" fill-opacity="0.70">ﾐ</text>
+<text x="450" y="-166" fill="#F06292" fill-opacity="0.75">6</text>
+<text x="450" y="-148" fill="#F06292" fill-opacity="0.80">ｻ</text>
+<text x="450" y="-130" fill="#F06292" fill-opacity="0.85">1</text>
+<text x="450" y="-112" fill="#F06292" fill-opacity="0.90">ｵ</text>
+<text x="450" y="-94" fill="#F06292" fill-opacity="0.95">ﾘ</text>
+<text x="450" y="-76" fill="#FFE4EE">ｻ</text>
+</g>
+<g class="c" style="animation-duration:4.96s;animation-delay:-3.04s">
+<text x="470" y="-382" fill="#F06292" fill-opacity="0.15">ｺ</text>
+<text x="470" y="-364" fill="#F06292" fill-opacity="0.21">ﾏ</text>
+<text x="470" y="-346" fill="#F06292" fill-opacity="0.27">ﾁ</text>
+<text x="470" y="-328" fill="#F06292" fill-opacity="0.33">ﾀ</text>
+<text x="470" y="-310" fill="#F06292" fill-opacity="0.39">ｳ</text>
+<text x="470" y="-292" fill="#F06292" fill-opacity="0.45">ﾊ</text>
+<text x="470" y="-274" fill="#F06292" fill-opacity="0.51">ﾂ</text>
+<text x="470" y="-256" fill="#F06292" fill-opacity="0.57">ﾉ</text>
+<text x="470" y="-238" fill="#F06292" fill-opacity="0.64">5</text>
+<text x="470" y="-220" fill="#F06292" fill-opacity="0.70">4</text>
+<text x="470" y="-202" fill="#F06292" fill-opacity="0.76">ﾙ</text>
+<text x="470" y="-184" fill="#F06292" fill-opacity="0.82">ﾍ</text>
+<text x="470" y="-166" fill="#F06292" fill-opacity="0.88">ﾖ</text>
+<text x="470" y="-148" fill="#F06292" fill-opacity="0.94">ｷ</text>
+<text x="470" y="-130" fill="#FFE4EE">ﾓ</text>
+</g>
+<g class="c" style="animation-duration:4.96s;animation-delay:-0.56s">
+<text x="470" y="-382" fill="#F06292" fill-opacity="0.15">9</text>
+<text x="470" y="-364" fill="#F06292" fill-opacity="0.20">6</text>
+<text x="470" y="-346" fill="#F06292" fill-opacity="0.25">ﾉ</text>
+<text x="470" y="-328" fill="#F06292" fill-opacity="0.30" class="b">ﾕ</text>
+<text x="470" y="-310" fill="#F06292" fill-opacity="0.35">ﾆ</text>
+<text x="470" y="-292" fill="#F06292" fill-opacity="0.40">ﾍ</text>
+<text x="470" y="-274" fill="#F06292" fill-opacity="0.45">ﾘ</text>
+<text x="470" y="-256" fill="#F06292" fill-opacity="0.50">ｴ</text>
+<text x="470" y="-238" fill="#F06292" fill-opacity="0.55">ﾒ</text>
+<text x="470" y="-220" fill="#F06292" fill-opacity="0.60">ﾙ</text>
+<text x="470" y="-202" fill="#F06292" fill-opacity="0.65">ﾖ</text>
+<text x="470" y="-184" fill="#F06292" fill-opacity="0.70">ﾅ</text>
+<text x="470" y="-166" fill="#F06292" fill-opacity="0.75" class="b">2</text>
+<text x="470" y="-148" fill="#F06292" fill-opacity="0.80">ｺ</text>
+<text x="470" y="-130" fill="#F06292" fill-opacity="0.85">ﾙ</text>
+<text x="470" y="-112" fill="#F06292" fill-opacity="0.90">ﾑ</text>
+<text x="470" y="-94" fill="#F06292" fill-opacity="0.95" class="b">ｴ</text>
+<text x="470" y="-76" fill="#FFE4EE">ｿ</text>
+</g>
+<g class="c" style="animation-duration:6.26s;animation-delay:-0.29s">
+<text x="490" y="-382" fill="#F06292" fill-opacity="0.15">ｱ</text>
+<text x="490" y="-364" fill="#F06292" fill-opacity="0.27" class="b">ﾄ</text>
+<text x="490" y="-346" fill="#F06292" fill-opacity="0.39">ﾇ</text>
+<text x="490" y="-328" fill="#F06292" fill-opacity="0.51">ﾋ</text>
+<text x="490" y="-310" fill="#F06292" fill-opacity="0.64" class="b">ﾖ</text>
+<text x="490" y="-292" fill="#F06292" fill-opacity="0.76">ﾈ</text>
+<text x="490" y="-274" fill="#F06292" fill-opacity="0.88">ﾏ</text>
+<text x="490" y="-256" fill="#FFE4EE">ｱ</text>
+</g>
+<g class="c" style="animation-duration:6.26s;animation-delay:-3.41s">
+<text x="490" y="-382" fill="#F06292" fill-opacity="0.15" class="b">0</text>
+<text x="490" y="-364" fill="#F06292" fill-opacity="0.23" class="b">ｷ</text>
+<text x="490" y="-346" fill="#F06292" fill-opacity="0.32">ｺ</text>
+<text x="490" y="-328" fill="#F06292" fill-opacity="0.41">5</text>
+<text x="490" y="-310" fill="#F06292" fill-opacity="0.49">6</text>
+<text x="490" y="-292" fill="#F06292" fill-opacity="0.57" class="b">ｱ</text>
+<text x="490" y="-274" fill="#F06292" fill-opacity="0.66">7</text>
+<text x="490" y="-256" fill="#F06292" fill-opacity="0.74">ﾇ</text>
+<text x="490" y="-238" fill="#F06292" fill-opacity="0.83">ﾖ</text>
+<text x="490" y="-220" fill="#F06292" fill-opacity="0.92">ﾒ</text>
+<text x="490" y="-202" fill="#FFE4EE">ﾀ</text>
+</g>
+<g class="c" style="animation-duration:4.24s;animation-delay:-0.00s">
+<text x="510" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾓ</text>
+<text x="510" y="-364" fill="#F06292" fill-opacity="0.27">ｼ</text>
+<text x="510" y="-346" fill="#F06292" fill-opacity="0.39">ｴ</text>
+<text x="510" y="-328" fill="#F06292" fill-opacity="0.51" class="b">ｷ</text>
+<text x="510" y="-310" fill="#F06292" fill-opacity="0.64">ﾔ</text>
+<text x="510" y="-292" fill="#F06292" fill-opacity="0.76" class="b">ｽ</text>
+<text x="510" y="-274" fill="#F06292" fill-opacity="0.88">ｽ</text>
+<text x="510" y="-256" fill="#FFE4EE">ﾚ</text>
+</g>
+<g class="c" style="animation-duration:4.24s;animation-delay:-2.12s">
+<text x="510" y="-382" fill="#F06292" fill-opacity="0.15">ﾚ</text>
+<text x="510" y="-364" fill="#F06292" fill-opacity="0.21">7</text>
+<text x="510" y="-346" fill="#F06292" fill-opacity="0.26">ﾑ</text>
+<text x="510" y="-328" fill="#F06292" fill-opacity="0.32">ﾄ</text>
+<text x="510" y="-310" fill="#F06292" fill-opacity="0.38">1</text>
+<text x="510" y="-292" fill="#F06292" fill-opacity="0.43">0</text>
+<text x="510" y="-274" fill="#F06292" fill-opacity="0.49">ﾉ</text>
+<text x="510" y="-256" fill="#F06292" fill-opacity="0.55">2</text>
+<text x="510" y="-238" fill="#F06292" fill-opacity="0.60">ｶ</text>
+<text x="510" y="-220" fill="#F06292" fill-opacity="0.66">ﾍ</text>
+<text x="510" y="-202" fill="#F06292" fill-opacity="0.72">ｷ</text>
+<text x="510" y="-184" fill="#F06292" fill-opacity="0.77" class="b">ﾚ</text>
+<text x="510" y="-166" fill="#F06292" fill-opacity="0.83">ﾆ</text>
+<text x="510" y="-148" fill="#F06292" fill-opacity="0.89">ﾝ</text>
+<text x="510" y="-130" fill="#F06292" fill-opacity="0.94">ﾁ</text>
+<text x="510" y="-112" fill="#FFE4EE">ﾂ</text>
+</g>
+<g class="c" style="animation-duration:6.36s;animation-delay:-4.32s">
+<text x="530" y="-382" fill="#F06292" fill-opacity="0.15">5</text>
+<text x="530" y="-364" fill="#F06292" fill-opacity="0.20">ﾁ</text>
+<text x="530" y="-346" fill="#F06292" fill-opacity="0.25" class="b">ｾ</text>
+<text x="530" y="-328" fill="#F06292" fill-opacity="0.30" class="b">ﾑ</text>
+<text x="530" y="-310" fill="#F06292" fill-opacity="0.35">ﾁ</text>
+<text x="530" y="-292" fill="#F06292" fill-opacity="0.40">8</text>
+<text x="530" y="-274" fill="#F06292" fill-opacity="0.45">ｻ</text>
+<text x="530" y="-256" fill="#F06292" fill-opacity="0.50">ﾅ</text>
+<text x="530" y="-238" fill="#F06292" fill-opacity="0.55">ﾉ</text>
+<text x="530" y="-220" fill="#F06292" fill-opacity="0.60">ﾀ</text>
+<text x="530" y="-202" fill="#F06292" fill-opacity="0.65">9</text>
+<text x="530" y="-184" fill="#F06292" fill-opacity="0.70">ﾝ</text>
+<text x="530" y="-166" fill="#F06292" fill-opacity="0.75">8</text>
+<text x="530" y="-148" fill="#F06292" fill-opacity="0.80">ﾏ</text>
+<text x="530" y="-130" fill="#F06292" fill-opacity="0.85">ﾒ</text>
+<text x="530" y="-112" fill="#F06292" fill-opacity="0.90" class="b">9</text>
+<text x="530" y="-94" fill="#F06292" fill-opacity="0.95">1</text>
+<text x="530" y="-76" fill="#FFE4EE">ﾄ</text>
+</g>
+<g class="c" style="animation-duration:6.36s;animation-delay:-1.14s">
+<text x="530" y="-382" fill="#F06292" fill-opacity="0.15">ﾊ</text>
+<text x="530" y="-364" fill="#F06292" fill-opacity="0.23">ｵ</text>
+<text x="530" y="-346" fill="#F06292" fill-opacity="0.32" class="b">ｻ</text>
+<text x="530" y="-328" fill="#F06292" fill-opacity="0.41" class="b">ｲ</text>
+<text x="530" y="-310" fill="#F06292" fill-opacity="0.49">ﾘ</text>
+<text x="530" y="-292" fill="#F06292" fill-opacity="0.57">ﾇ</text>
+<text x="530" y="-274" fill="#F06292" fill-opacity="0.66" class="b">ﾝ</text>
+<text x="530" y="-256" fill="#F06292" fill-opacity="0.74" class="b">ｳ</text>
+<text x="530" y="-238" fill="#F06292" fill-opacity="0.83">ﾚ</text>
+<text x="530" y="-220" fill="#F06292" fill-opacity="0.92" class="b">ﾝ</text>
+<text x="530" y="-202" fill="#FFE4EE">ｳ</text>
+</g>
+<g class="c" style="animation-duration:3.80s;animation-delay:-2.24s">
+<text x="550" y="-382" fill="#F06292" fill-opacity="0.15">ｽ</text>
+<text x="550" y="-364" fill="#F06292" fill-opacity="0.22">7</text>
+<text x="550" y="-346" fill="#F06292" fill-opacity="0.29" class="b">ﾛ</text>
+<text x="550" y="-328" fill="#F06292" fill-opacity="0.36">3</text>
+<text x="550" y="-310" fill="#F06292" fill-opacity="0.43" class="b">ﾉ</text>
+<text x="550" y="-292" fill="#F06292" fill-opacity="0.50">ｾ</text>
+<text x="550" y="-274" fill="#F06292" fill-opacity="0.57" class="b">ｳ</text>
+<text x="550" y="-256" fill="#F06292" fill-opacity="0.65">9</text>
+<text x="550" y="-238" fill="#F06292" fill-opacity="0.72">3</text>
+<text x="550" y="-220" fill="#F06292" fill-opacity="0.79">7</text>
+<text x="550" y="-202" fill="#F06292" fill-opacity="0.86">ﾙ</text>
+<text x="550" y="-184" fill="#F06292" fill-opacity="0.93" class="b">ｷ</text>
+<text x="550" y="-166" fill="#FFE4EE">5</text>
+</g>
+<g class="c" style="animation-duration:3.80s;animation-delay:-0.34s">
+<text x="550" y="-382" fill="#F06292" fill-opacity="0.15">ｾ</text>
+<text x="550" y="-364" fill="#F06292" fill-opacity="0.20">ﾆ</text>
+<text x="550" y="-346" fill="#F06292" fill-opacity="0.25">ｲ</text>
+<text x="550" y="-328" fill="#F06292" fill-opacity="0.30" class="b">ﾃ</text>
+<text x="550" y="-310" fill="#F06292" fill-opacity="0.35">3</text>
+<text x="550" y="-292" fill="#F06292" fill-opacity="0.40">ﾅ</text>
+<text x="550" y="-274" fill="#F06292" fill-opacity="0.45">ﾗ</text>
+<text x="550" y="-256" fill="#F06292" fill-opacity="0.50">9</text>
+<text x="550" y="-238" fill="#F06292" fill-opacity="0.55" class="b">2</text>
+<text x="550" y="-220" fill="#F06292" fill-opacity="0.60" class="b">ﾋ</text>
+<text x="550" y="-202" fill="#F06292" fill-opacity="0.65">ﾒ</text>
+<text x="550" y="-184" fill="#F06292" fill-opacity="0.70">ﾇ</text>
+<text x="550" y="-166" fill="#F06292" fill-opacity="0.75">ｴ</text>
+<text x="550" y="-148" fill="#F06292" fill-opacity="0.80">ｾ</text>
+<text x="550" y="-130" fill="#F06292" fill-opacity="0.85" class="b">7</text>
+<text x="550" y="-112" fill="#F06292" fill-opacity="0.90">7</text>
+<text x="550" y="-94" fill="#F06292" fill-opacity="0.95" class="b">ﾌ</text>
+<text x="550" y="-76" fill="#FFE4EE">ｽ</text>
+</g>
+<g class="c" style="animation-duration:4.80s;animation-delay:-3.60s">
+<text x="570" y="-382" fill="#F06292" fill-opacity="0.15">ｱ</text>
+<text x="570" y="-364" fill="#F06292" fill-opacity="0.27">ｷ</text>
+<text x="570" y="-346" fill="#F06292" fill-opacity="0.39">5</text>
+<text x="570" y="-328" fill="#F06292" fill-opacity="0.51">ﾐ</text>
+<text x="570" y="-310" fill="#F06292" fill-opacity="0.64">8</text>
+<text x="570" y="-292" fill="#F06292" fill-opacity="0.76">ﾕ</text>
+<text x="570" y="-274" fill="#F06292" fill-opacity="0.88">ﾃ</text>
+<text x="570" y="-256" fill="#FFE4EE">ﾝ</text>
+</g>
+<g class="c" style="animation-duration:4.80s;animation-delay:-1.20s">
+<text x="570" y="-382" fill="#F06292" fill-opacity="0.15">ﾐ</text>
+<text x="570" y="-364" fill="#F06292" fill-opacity="0.23">ﾙ</text>
+<text x="570" y="-346" fill="#F06292" fill-opacity="0.32">ﾐ</text>
+<text x="570" y="-328" fill="#F06292" fill-opacity="0.41">ﾝ</text>
+<text x="570" y="-310" fill="#F06292" fill-opacity="0.49">ｷ</text>
+<text x="570" y="-292" fill="#F06292" fill-opacity="0.57" class="b">ﾇ</text>
+<text x="570" y="-274" fill="#F06292" fill-opacity="0.66">ﾊ</text>
+<text x="570" y="-256" fill="#F06292" fill-opacity="0.74" class="b">2</text>
+<text x="570" y="-238" fill="#F06292" fill-opacity="0.83" class="b">ﾚ</text>
+<text x="570" y="-220" fill="#F06292" fill-opacity="0.92">ｾ</text>
+<text x="570" y="-202" fill="#FFE4EE">ﾌ</text>
+</g>
+<g class="c" style="animation-duration:7.56s;animation-delay:-3.79s">
+<text x="590" y="-382" fill="#F06292" fill-opacity="0.15">ﾙ</text>
+<text x="590" y="-364" fill="#F06292" fill-opacity="0.22" class="b">ﾎ</text>
+<text x="590" y="-346" fill="#F06292" fill-opacity="0.28">ﾗ</text>
+<text x="590" y="-328" fill="#F06292" fill-opacity="0.35">3</text>
+<text x="590" y="-310" fill="#F06292" fill-opacity="0.41">ｳ</text>
+<text x="590" y="-292" fill="#F06292" fill-opacity="0.48">ﾅ</text>
+<text x="590" y="-274" fill="#F06292" fill-opacity="0.54">8</text>
+<text x="590" y="-256" fill="#F06292" fill-opacity="0.61">ﾔ</text>
+<text x="590" y="-238" fill="#F06292" fill-opacity="0.67">ｻ</text>
+<text x="590" y="-220" fill="#F06292" fill-opacity="0.74">ﾝ</text>
+<text x="590" y="-202" fill="#F06292" fill-opacity="0.80">ﾖ</text>
+<text x="590" y="-184" fill="#F06292" fill-opacity="0.87">ﾆ</text>
+<text x="590" y="-166" fill="#F06292" fill-opacity="0.93">ﾝ</text>
+<text x="590" y="-148" fill="#FFE4EE">ｽ</text>
+</g>
+<g class="c" style="animation-duration:7.56s;animation-delay:-0.01s">
+<text x="590" y="-382" fill="#F06292" fill-opacity="0.15">ﾄ</text>
+<text x="590" y="-364" fill="#F06292" fill-opacity="0.23">7</text>
+<text x="590" y="-346" fill="#F06292" fill-opacity="0.30">ｺ</text>
+<text x="590" y="-328" fill="#F06292" fill-opacity="0.38">ﾀ</text>
+<text x="590" y="-310" fill="#F06292" fill-opacity="0.46">ﾗ</text>
+<text x="590" y="-292" fill="#F06292" fill-opacity="0.54">ｻ</text>
+<text x="590" y="-274" fill="#F06292" fill-opacity="0.61">ｽ</text>
+<text x="590" y="-256" fill="#F06292" fill-opacity="0.69">1</text>
+<text x="590" y="-238" fill="#F06292" fill-opacity="0.77">ｻ</text>
+<text x="590" y="-220" fill="#F06292" fill-opacity="0.85">ｷ</text>
+<text x="590" y="-202" fill="#F06292" fill-opacity="0.92">ｺ</text>
+<text x="590" y="-184" fill="#FFE4EE">5</text>
+</g>
+<g class="c" style="animation-duration:4.86s;animation-delay:-1.45s">
+<text x="610" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ｽ</text>
+<text x="610" y="-364" fill="#F06292" fill-opacity="0.23">ｷ</text>
+<text x="610" y="-346" fill="#F06292" fill-opacity="0.30">ﾉ</text>
+<text x="610" y="-328" fill="#F06292" fill-opacity="0.38">ｱ</text>
+<text x="610" y="-310" fill="#F06292" fill-opacity="0.46">5</text>
+<text x="610" y="-292" fill="#F06292" fill-opacity="0.54">ｿ</text>
+<text x="610" y="-274" fill="#F06292" fill-opacity="0.61">ﾙ</text>
+<text x="610" y="-256" fill="#F06292" fill-opacity="0.69" class="b">ｲ</text>
+<text x="610" y="-238" fill="#F06292" fill-opacity="0.77">ﾗ</text>
+<text x="610" y="-220" fill="#F06292" fill-opacity="0.85">ｱ</text>
+<text x="610" y="-202" fill="#F06292" fill-opacity="0.92">9</text>
+<text x="610" y="-184" fill="#FFE4EE">ﾕ</text>
+</g>
+<g class="c" style="animation-duration:4.86s;animation-delay:-3.87s">
+<text x="610" y="-382" fill="#F06292" fill-opacity="0.15">2</text>
+<text x="610" y="-364" fill="#F06292" fill-opacity="0.20">9</text>
+<text x="610" y="-346" fill="#F06292" fill-opacity="0.26">1</text>
+<text x="610" y="-328" fill="#F06292" fill-opacity="0.31">4</text>
+<text x="610" y="-310" fill="#F06292" fill-opacity="0.36">ﾖ</text>
+<text x="610" y="-292" fill="#F06292" fill-opacity="0.42">ﾜ</text>
+<text x="610" y="-274" fill="#F06292" fill-opacity="0.47">ｸ</text>
+<text x="610" y="-256" fill="#F06292" fill-opacity="0.52">ﾅ</text>
+<text x="610" y="-238" fill="#F06292" fill-opacity="0.57" class="b">ﾝ</text>
+<text x="610" y="-220" fill="#F06292" fill-opacity="0.63">ﾋ</text>
+<text x="610" y="-202" fill="#F06292" fill-opacity="0.68">ﾊ</text>
+<text x="610" y="-184" fill="#F06292" fill-opacity="0.73">ﾙ</text>
+<text x="610" y="-166" fill="#F06292" fill-opacity="0.79">9</text>
+<text x="610" y="-148" fill="#F06292" fill-opacity="0.84" class="b">ﾎ</text>
+<text x="610" y="-130" fill="#F06292" fill-opacity="0.89">9</text>
+<text x="610" y="-112" fill="#F06292" fill-opacity="0.95">ﾜ</text>
+<text x="610" y="-94" fill="#FFE4EE">ｼ</text>
+</g>
+<g class="c" style="animation-duration:7.53s;animation-delay:-2.47s">
+<text x="630" y="-382" fill="#F06292" fill-opacity="0.15">ﾉ</text>
+<text x="630" y="-364" fill="#F06292" fill-opacity="0.27" class="b">ｷ</text>
+<text x="630" y="-346" fill="#F06292" fill-opacity="0.39">ﾓ</text>
+<text x="630" y="-328" fill="#F06292" fill-opacity="0.51">0</text>
+<text x="630" y="-310" fill="#F06292" fill-opacity="0.64">ｽ</text>
+<text x="630" y="-292" fill="#F06292" fill-opacity="0.76">ｷ</text>
+<text x="630" y="-274" fill="#F06292" fill-opacity="0.88">ﾎ</text>
+<text x="630" y="-256" fill="#FFE4EE">0</text>
+</g>
+<g class="c" style="animation-duration:7.53s;animation-delay:-6.23s">
+<text x="630" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾑ</text>
+<text x="630" y="-364" fill="#F06292" fill-opacity="0.21">5</text>
+<text x="630" y="-346" fill="#F06292" fill-opacity="0.27">ﾒ</text>
+<text x="630" y="-328" fill="#F06292" fill-opacity="0.33">2</text>
+<text x="630" y="-310" fill="#F06292" fill-opacity="0.39">ｾ</text>
+<text x="630" y="-292" fill="#F06292" fill-opacity="0.45">ｼ</text>
+<text x="630" y="-274" fill="#F06292" fill-opacity="0.51">3</text>
+<text x="630" y="-256" fill="#F06292" fill-opacity="0.57">1</text>
+<text x="630" y="-238" fill="#F06292" fill-opacity="0.64">ﾇ</text>
+<text x="630" y="-220" fill="#F06292" fill-opacity="0.70">ﾁ</text>
+<text x="630" y="-202" fill="#F06292" fill-opacity="0.76" class="b">ﾊ</text>
+<text x="630" y="-184" fill="#F06292" fill-opacity="0.82">ｵ</text>
+<text x="630" y="-166" fill="#F06292" fill-opacity="0.88">ﾋ</text>
+<text x="630" y="-148" fill="#F06292" fill-opacity="0.94">ﾜ</text>
+<text x="630" y="-130" fill="#FFE4EE">ﾁ</text>
+</g>
+<g class="c" style="animation-duration:3.99s;animation-delay:-1.21s">
+<text x="650" y="-382" fill="#F06292" fill-opacity="0.15">ﾒ</text>
+<text x="650" y="-364" fill="#F06292" fill-opacity="0.22">6</text>
+<text x="650" y="-346" fill="#F06292" fill-opacity="0.28">ﾎ</text>
+<text x="650" y="-328" fill="#F06292" fill-opacity="0.35">ｹ</text>
+<text x="650" y="-310" fill="#F06292" fill-opacity="0.41">ｵ</text>
+<text x="650" y="-292" fill="#F06292" fill-opacity="0.48">ﾙ</text>
+<text x="650" y="-274" fill="#F06292" fill-opacity="0.54">ﾚ</text>
+<text x="650" y="-256" fill="#F06292" fill-opacity="0.61">ｿ</text>
+<text x="650" y="-238" fill="#F06292" fill-opacity="0.67">ｺ</text>
+<text x="650" y="-220" fill="#F06292" fill-opacity="0.74">ﾙ</text>
+<text x="650" y="-202" fill="#F06292" fill-opacity="0.80">5</text>
+<text x="650" y="-184" fill="#F06292" fill-opacity="0.87">ﾎ</text>
+<text x="650" y="-166" fill="#F06292" fill-opacity="0.93">3</text>
+<text x="650" y="-148" fill="#FFE4EE">ｹ</text>
+</g>
+<g class="c" style="animation-duration:3.99s;animation-delay:-3.21s">
+<text x="650" y="-382" fill="#F06292" fill-opacity="0.15">ﾇ</text>
+<text x="650" y="-364" fill="#F06292" fill-opacity="0.21">ｿ</text>
+<text x="650" y="-346" fill="#F06292" fill-opacity="0.27">ﾉ</text>
+<text x="650" y="-328" fill="#F06292" fill-opacity="0.33">ﾌ</text>
+<text x="650" y="-310" fill="#F06292" fill-opacity="0.39" class="b">ﾏ</text>
+<text x="650" y="-292" fill="#F06292" fill-opacity="0.45">1</text>
+<text x="650" y="-274" fill="#F06292" fill-opacity="0.51">ﾇ</text>
+<text x="650" y="-256" fill="#F06292" fill-opacity="0.57">ﾄ</text>
+<text x="650" y="-238" fill="#F06292" fill-opacity="0.64">ﾐ</text>
+<text x="650" y="-220" fill="#F06292" fill-opacity="0.70" class="b">ﾙ</text>
+<text x="650" y="-202" fill="#F06292" fill-opacity="0.76">ﾈ</text>
+<text x="650" y="-184" fill="#F06292" fill-opacity="0.82">ﾄ</text>
+<text x="650" y="-166" fill="#F06292" fill-opacity="0.88" class="b">ｴ</text>
+<text x="650" y="-148" fill="#F06292" fill-opacity="0.94">ﾕ</text>
+<text x="650" y="-130" fill="#FFE4EE">5</text>
+</g>
+<g class="c" style="animation-duration:7.74s;animation-delay:-4.11s">
+<text x="670" y="-382" fill="#F06292" fill-opacity="0.15">ﾙ</text>
+<text x="670" y="-364" fill="#F06292" fill-opacity="0.22" class="b">ﾛ</text>
+<text x="670" y="-346" fill="#F06292" fill-opacity="0.29">ｵ</text>
+<text x="670" y="-328" fill="#F06292" fill-opacity="0.36">ﾁ</text>
+<text x="670" y="-310" fill="#F06292" fill-opacity="0.43" class="b">ﾖ</text>
+<text x="670" y="-292" fill="#F06292" fill-opacity="0.50">ｿ</text>
+<text x="670" y="-274" fill="#F06292" fill-opacity="0.57">ﾍ</text>
+<text x="670" y="-256" fill="#F06292" fill-opacity="0.65">ｺ</text>
+<text x="670" y="-238" fill="#F06292" fill-opacity="0.72">ﾊ</text>
+<text x="670" y="-220" fill="#F06292" fill-opacity="0.79">ｻ</text>
+<text x="670" y="-202" fill="#F06292" fill-opacity="0.86">ﾝ</text>
+<text x="670" y="-184" fill="#F06292" fill-opacity="0.93" class="b">5</text>
+<text x="670" y="-166" fill="#FFE4EE">ﾔ</text>
+</g>
+<g class="c" style="animation-duration:7.74s;animation-delay:-0.24s">
+<text x="670" y="-382" fill="#F06292" fill-opacity="0.15">8</text>
+<text x="670" y="-364" fill="#F06292" fill-opacity="0.20">ﾐ</text>
+<text x="670" y="-346" fill="#F06292" fill-opacity="0.25" class="b">ﾒ</text>
+<text x="670" y="-328" fill="#F06292" fill-opacity="0.30">8</text>
+<text x="670" y="-310" fill="#F06292" fill-opacity="0.35">ｸ</text>
+<text x="670" y="-292" fill="#F06292" fill-opacity="0.40">ﾁ</text>
+<text x="670" y="-274" fill="#F06292" fill-opacity="0.45" class="b">7</text>
+<text x="670" y="-256" fill="#F06292" fill-opacity="0.50">ﾐ</text>
+<text x="670" y="-238" fill="#F06292" fill-opacity="0.55">ﾏ</text>
+<text x="670" y="-220" fill="#F06292" fill-opacity="0.60">ｺ</text>
+<text x="670" y="-202" fill="#F06292" fill-opacity="0.65">ﾀ</text>
+<text x="670" y="-184" fill="#F06292" fill-opacity="0.70">ﾓ</text>
+<text x="670" y="-166" fill="#F06292" fill-opacity="0.75" class="b">2</text>
+<text x="670" y="-148" fill="#F06292" fill-opacity="0.80">8</text>
+<text x="670" y="-130" fill="#F06292" fill-opacity="0.85">ﾝ</text>
+<text x="670" y="-112" fill="#F06292" fill-opacity="0.90">ﾛ</text>
+<text x="670" y="-94" fill="#F06292" fill-opacity="0.95">ﾎ</text>
+<text x="670" y="-76" fill="#FFE4EE">ﾋ</text>
+</g>
+<g class="c" style="animation-duration:8.00s;animation-delay:-5.41s">
+<text x="690" y="-382" fill="#F06292" fill-opacity="0.15">ﾙ</text>
+<text x="690" y="-364" fill="#F06292" fill-opacity="0.24" class="b">ﾚ</text>
+<text x="690" y="-346" fill="#F06292" fill-opacity="0.34" class="b">ﾘ</text>
+<text x="690" y="-328" fill="#F06292" fill-opacity="0.43">2</text>
+<text x="690" y="-310" fill="#F06292" fill-opacity="0.53">ﾆ</text>
+<text x="690" y="-292" fill="#F06292" fill-opacity="0.62">ｷ</text>
+<text x="690" y="-274" fill="#F06292" fill-opacity="0.72">ﾐ</text>
+<text x="690" y="-256" fill="#F06292" fill-opacity="0.81" class="b">ｺ</text>
+<text x="690" y="-238" fill="#F06292" fill-opacity="0.91">0</text>
+<text x="690" y="-220" fill="#FFE4EE">ｹ</text>
+</g>
+<g class="c" style="animation-duration:8.00s;animation-delay:-1.41s">
+<text x="690" y="-382" fill="#F06292" fill-opacity="0.15">ｷ</text>
+<text x="690" y="-364" fill="#F06292" fill-opacity="0.22">ﾈ</text>
+<text x="690" y="-346" fill="#F06292" fill-opacity="0.29">4</text>
+<text x="690" y="-328" fill="#F06292" fill-opacity="0.36">4</text>
+<text x="690" y="-310" fill="#F06292" fill-opacity="0.43">ﾃ</text>
+<text x="690" y="-292" fill="#F06292" fill-opacity="0.50">ﾌ</text>
+<text x="690" y="-274" fill="#F06292" fill-opacity="0.57">ｴ</text>
+<text x="690" y="-256" fill="#F06292" fill-opacity="0.65">ﾃ</text>
+<text x="690" y="-238" fill="#F06292" fill-opacity="0.72">ﾐ</text>
+<text x="690" y="-220" fill="#F06292" fill-opacity="0.79">ﾑ</text>
+<text x="690" y="-202" fill="#F06292" fill-opacity="0.86">ﾑ</text>
+<text x="690" y="-184" fill="#F06292" fill-opacity="0.93">ｾ</text>
+<text x="690" y="-166" fill="#FFE4EE">5</text>
+</g>
+<g class="c" style="animation-duration:4.03s;animation-delay:-0.78s">
+<text x="710" y="-382" fill="#F06292" fill-opacity="0.15">ｹ</text>
+<text x="710" y="-364" fill="#F06292" fill-opacity="0.23" class="b">ﾙ</text>
+<text x="710" y="-346" fill="#F06292" fill-opacity="0.30">ｳ</text>
+<text x="710" y="-328" fill="#F06292" fill-opacity="0.38">ﾔ</text>
+<text x="710" y="-310" fill="#F06292" fill-opacity="0.46">ﾓ</text>
+<text x="710" y="-292" fill="#F06292" fill-opacity="0.54">ﾊ</text>
+<text x="710" y="-274" fill="#F06292" fill-opacity="0.61" class="b">ｱ</text>
+<text x="710" y="-256" fill="#F06292" fill-opacity="0.69">7</text>
+<text x="710" y="-238" fill="#F06292" fill-opacity="0.77">ﾗ</text>
+<text x="710" y="-220" fill="#F06292" fill-opacity="0.85">ｴ</text>
+<text x="710" y="-202" fill="#F06292" fill-opacity="0.92">ﾓ</text>
+<text x="710" y="-184" fill="#FFE4EE">ﾘ</text>
+</g>
+<g class="c" style="animation-duration:4.03s;animation-delay:-2.79s">
+<text x="710" y="-382" fill="#F06292" fill-opacity="0.15">ﾙ</text>
+<text x="710" y="-364" fill="#F06292" fill-opacity="0.24">ﾝ</text>
+<text x="710" y="-346" fill="#F06292" fill-opacity="0.34" class="b">ﾜ</text>
+<text x="710" y="-328" fill="#F06292" fill-opacity="0.43">ｳ</text>
+<text x="710" y="-310" fill="#F06292" fill-opacity="0.53">ﾎ</text>
+<text x="710" y="-292" fill="#F06292" fill-opacity="0.62" class="b">ｼ</text>
+<text x="710" y="-274" fill="#F06292" fill-opacity="0.72">ｼ</text>
+<text x="710" y="-256" fill="#F06292" fill-opacity="0.81">ﾋ</text>
+<text x="710" y="-238" fill="#F06292" fill-opacity="0.91" class="b">ﾚ</text>
+<text x="710" y="-220" fill="#FFE4EE">7</text>
+</g>
+<g class="c" style="animation-duration:4.12s;animation-delay:-1.28s">
+<text x="730" y="-382" fill="#F06292" fill-opacity="0.15">ﾄ</text>
+<text x="730" y="-364" fill="#F06292" fill-opacity="0.23">ｳ</text>
+<text x="730" y="-346" fill="#F06292" fill-opacity="0.30">ﾌ</text>
+<text x="730" y="-328" fill="#F06292" fill-opacity="0.38">ﾖ</text>
+<text x="730" y="-310" fill="#F06292" fill-opacity="0.46">ｴ</text>
+<text x="730" y="-292" fill="#F06292" fill-opacity="0.54" class="b">ﾒ</text>
+<text x="730" y="-274" fill="#F06292" fill-opacity="0.61">ｸ</text>
+<text x="730" y="-256" fill="#F06292" fill-opacity="0.69">ﾋ</text>
+<text x="730" y="-238" fill="#F06292" fill-opacity="0.77">ﾊ</text>
+<text x="730" y="-220" fill="#F06292" fill-opacity="0.85">ｱ</text>
+<text x="730" y="-202" fill="#F06292" fill-opacity="0.92">ﾗ</text>
+<text x="730" y="-184" fill="#FFE4EE">ﾛ</text>
+</g>
+<g class="c" style="animation-duration:4.12s;animation-delay:-3.34s">
+<text x="730" y="-382" fill="#F06292" fill-opacity="0.15">ﾏ</text>
+<text x="730" y="-364" fill="#F06292" fill-opacity="0.24" class="b">ﾔ</text>
+<text x="730" y="-346" fill="#F06292" fill-opacity="0.34">ﾚ</text>
+<text x="730" y="-328" fill="#F06292" fill-opacity="0.43">ｺ</text>
+<text x="730" y="-310" fill="#F06292" fill-opacity="0.53" class="b">ﾌ</text>
+<text x="730" y="-292" fill="#F06292" fill-opacity="0.62">ﾜ</text>
+<text x="730" y="-274" fill="#F06292" fill-opacity="0.72" class="b">9</text>
+<text x="730" y="-256" fill="#F06292" fill-opacity="0.81" class="b">ｸ</text>
+<text x="730" y="-238" fill="#F06292" fill-opacity="0.91">ｲ</text>
+<text x="730" y="-220" fill="#FFE4EE">ﾕ</text>
+</g>
+<g class="c" style="animation-duration:4.59s;animation-delay:-3.37s">
+<text x="750" y="-382" fill="#F06292" fill-opacity="0.15">ｴ</text>
+<text x="750" y="-364" fill="#F06292" fill-opacity="0.24">2</text>
+<text x="750" y="-346" fill="#F06292" fill-opacity="0.34" class="b">9</text>
+<text x="750" y="-328" fill="#F06292" fill-opacity="0.43" class="b">3</text>
+<text x="750" y="-310" fill="#F06292" fill-opacity="0.53">ﾙ</text>
+<text x="750" y="-292" fill="#F06292" fill-opacity="0.62">ﾐ</text>
+<text x="750" y="-274" fill="#F06292" fill-opacity="0.72">ﾁ</text>
+<text x="750" y="-256" fill="#F06292" fill-opacity="0.81">ｴ</text>
+<text x="750" y="-238" fill="#F06292" fill-opacity="0.91" class="b">ｱ</text>
+<text x="750" y="-220" fill="#FFE4EE">ﾚ</text>
+</g>
+<g class="c" style="animation-duration:4.59s;animation-delay:-1.07s">
+<text x="750" y="-382" fill="#F06292" fill-opacity="0.15">7</text>
+<text x="750" y="-364" fill="#F06292" fill-opacity="0.20">ﾉ</text>
+<text x="750" y="-346" fill="#F06292" fill-opacity="0.25">1</text>
+<text x="750" y="-328" fill="#F06292" fill-opacity="0.30">8</text>
+<text x="750" y="-310" fill="#F06292" fill-opacity="0.35">ｴ</text>
+<text x="750" y="-292" fill="#F06292" fill-opacity="0.40">ﾕ</text>
+<text x="750" y="-274" fill="#F06292" fill-opacity="0.45">ﾏ</text>
+<text x="750" y="-256" fill="#F06292" fill-opacity="0.50">ｺ</text>
+<text x="750" y="-238" fill="#F06292" fill-opacity="0.55">ｸ</text>
+<text x="750" y="-220" fill="#F06292" fill-opacity="0.60">ﾚ</text>
+<text x="750" y="-202" fill="#F06292" fill-opacity="0.65">6</text>
+<text x="750" y="-184" fill="#F06292" fill-opacity="0.70">ﾉ</text>
+<text x="750" y="-166" fill="#F06292" fill-opacity="0.75">ﾍ</text>
+<text x="750" y="-148" fill="#F06292" fill-opacity="0.80">5</text>
+<text x="750" y="-130" fill="#F06292" fill-opacity="0.85">ﾆ</text>
+<text x="750" y="-112" fill="#F06292" fill-opacity="0.90">ｴ</text>
+<text x="750" y="-94" fill="#F06292" fill-opacity="0.95">ﾚ</text>
+<text x="750" y="-76" fill="#FFE4EE">7</text>
+</g>
+<g class="c" style="animation-duration:6.20s;animation-delay:-5.39s">
+<text x="770" y="-382" fill="#F06292" fill-opacity="0.15">8</text>
+<text x="770" y="-364" fill="#F06292" fill-opacity="0.27">8</text>
+<text x="770" y="-346" fill="#F06292" fill-opacity="0.39">ﾌ</text>
+<text x="770" y="-328" fill="#F06292" fill-opacity="0.51">ﾀ</text>
+<text x="770" y="-310" fill="#F06292" fill-opacity="0.64">ﾜ</text>
+<text x="770" y="-292" fill="#F06292" fill-opacity="0.76">4</text>
+<text x="770" y="-274" fill="#F06292" fill-opacity="0.88">6</text>
+<text x="770" y="-256" fill="#FFE4EE">ﾝ</text>
+</g>
+<g class="c" style="animation-duration:6.20s;animation-delay:-2.29s">
+<text x="770" y="-382" fill="#F06292" fill-opacity="0.15">ﾅ</text>
+<text x="770" y="-364" fill="#F06292" fill-opacity="0.27">ﾌ</text>
+<text x="770" y="-346" fill="#F06292" fill-opacity="0.39">7</text>
+<text x="770" y="-328" fill="#F06292" fill-opacity="0.51" class="b">5</text>
+<text x="770" y="-310" fill="#F06292" fill-opacity="0.64" class="b">8</text>
+<text x="770" y="-292" fill="#F06292" fill-opacity="0.76" class="b">ﾕ</text>
+<text x="770" y="-274" fill="#F06292" fill-opacity="0.88">9</text>
+<text x="770" y="-256" fill="#FFE4EE">ﾔ</text>
+</g>
+<g class="c" style="animation-duration:6.58s;animation-delay:-6.01s">
+<text x="790" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾓ</text>
+<text x="790" y="-364" fill="#F06292" fill-opacity="0.22">ﾔ</text>
+<text x="790" y="-346" fill="#F06292" fill-opacity="0.29">ﾉ</text>
+<text x="790" y="-328" fill="#F06292" fill-opacity="0.36">3</text>
+<text x="790" y="-310" fill="#F06292" fill-opacity="0.43">ｿ</text>
+<text x="790" y="-292" fill="#F06292" fill-opacity="0.50">ｴ</text>
+<text x="790" y="-274" fill="#F06292" fill-opacity="0.57">ﾎ</text>
+<text x="790" y="-256" fill="#F06292" fill-opacity="0.65">ﾁ</text>
+<text x="790" y="-238" fill="#F06292" fill-opacity="0.72">ｱ</text>
+<text x="790" y="-220" fill="#F06292" fill-opacity="0.79">ﾎ</text>
+<text x="790" y="-202" fill="#F06292" fill-opacity="0.86">ﾓ</text>
+<text x="790" y="-184" fill="#F06292" fill-opacity="0.93" class="b">4</text>
+<text x="790" y="-166" fill="#FFE4EE">ﾊ</text>
+</g>
+<g class="c" style="animation-duration:6.58s;animation-delay:-2.72s">
+<text x="790" y="-382" fill="#F06292" fill-opacity="0.15">ﾒ</text>
+<text x="790" y="-364" fill="#F06292" fill-opacity="0.20">8</text>
+<text x="790" y="-346" fill="#F06292" fill-opacity="0.26">ﾏ</text>
+<text x="790" y="-328" fill="#F06292" fill-opacity="0.31">ｽ</text>
+<text x="790" y="-310" fill="#F06292" fill-opacity="0.36" class="b">ｽ</text>
+<text x="790" y="-292" fill="#F06292" fill-opacity="0.42">6</text>
+<text x="790" y="-274" fill="#F06292" fill-opacity="0.47">ﾈ</text>
+<text x="790" y="-256" fill="#F06292" fill-opacity="0.52">ﾇ</text>
+<text x="790" y="-238" fill="#F06292" fill-opacity="0.57">ﾒ</text>
+<text x="790" y="-220" fill="#F06292" fill-opacity="0.63" class="b">ﾀ</text>
+<text x="790" y="-202" fill="#F06292" fill-opacity="0.68">ﾐ</text>
+<text x="790" y="-184" fill="#F06292" fill-opacity="0.73">ｷ</text>
+<text x="790" y="-166" fill="#F06292" fill-opacity="0.79">ﾎ</text>
+<text x="790" y="-148" fill="#F06292" fill-opacity="0.84">ｺ</text>
+<text x="790" y="-130" fill="#F06292" fill-opacity="0.89">ｲ</text>
+<text x="790" y="-112" fill="#F06292" fill-opacity="0.95">ﾒ</text>
+<text x="790" y="-94" fill="#FFE4EE">ｷ</text>
+</g>
+<g class="c" style="animation-duration:3.65s;animation-delay:-3.62s">
+<text x="810" y="-382" fill="#F06292" fill-opacity="0.15">ﾐ</text>
+<text x="810" y="-364" fill="#F06292" fill-opacity="0.20">ｾ</text>
+<text x="810" y="-346" fill="#F06292" fill-opacity="0.26">4</text>
+<text x="810" y="-328" fill="#F06292" fill-opacity="0.31">ｷ</text>
+<text x="810" y="-310" fill="#F06292" fill-opacity="0.36">4</text>
+<text x="810" y="-292" fill="#F06292" fill-opacity="0.42">ﾗ</text>
+<text x="810" y="-274" fill="#F06292" fill-opacity="0.47">ﾁ</text>
+<text x="810" y="-256" fill="#F06292" fill-opacity="0.52">ﾆ</text>
+<text x="810" y="-238" fill="#F06292" fill-opacity="0.57">ｼ</text>
+<text x="810" y="-220" fill="#F06292" fill-opacity="0.63" class="b">ｲ</text>
+<text x="810" y="-202" fill="#F06292" fill-opacity="0.68">ﾔ</text>
+<text x="810" y="-184" fill="#F06292" fill-opacity="0.73">0</text>
+<text x="810" y="-166" fill="#F06292" fill-opacity="0.79">9</text>
+<text x="810" y="-148" fill="#F06292" fill-opacity="0.84">ｵ</text>
+<text x="810" y="-130" fill="#F06292" fill-opacity="0.89">ﾙ</text>
+<text x="810" y="-112" fill="#F06292" fill-opacity="0.95">ｸ</text>
+<text x="810" y="-94" fill="#FFE4EE">ｶ</text>
+</g>
+<g class="c" style="animation-duration:3.65s;animation-delay:-1.79s">
+<text x="810" y="-382" fill="#F06292" fill-opacity="0.15">ﾅ</text>
+<text x="810" y="-364" fill="#F06292" fill-opacity="0.23" class="b">ﾚ</text>
+<text x="810" y="-346" fill="#F06292" fill-opacity="0.30">ﾛ</text>
+<text x="810" y="-328" fill="#F06292" fill-opacity="0.38">ｼ</text>
+<text x="810" y="-310" fill="#F06292" fill-opacity="0.46">ｻ</text>
+<text x="810" y="-292" fill="#F06292" fill-opacity="0.54">ﾀ</text>
+<text x="810" y="-274" fill="#F06292" fill-opacity="0.61">ｿ</text>
+<text x="810" y="-256" fill="#F06292" fill-opacity="0.69">ﾁ</text>
+<text x="810" y="-238" fill="#F06292" fill-opacity="0.77">ｴ</text>
+<text x="810" y="-220" fill="#F06292" fill-opacity="0.85">ｲ</text>
+<text x="810" y="-202" fill="#F06292" fill-opacity="0.92">ｴ</text>
+<text x="810" y="-184" fill="#FFE4EE">ﾑ</text>
+</g>
+<g class="c" style="animation-duration:6.69s;animation-delay:-4.33s">
+<text x="830" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ｴ</text>
+<text x="830" y="-364" fill="#F06292" fill-opacity="0.21">ﾅ</text>
+<text x="830" y="-346" fill="#F06292" fill-opacity="0.27">ｽ</text>
+<text x="830" y="-328" fill="#F06292" fill-opacity="0.33">ﾄ</text>
+<text x="830" y="-310" fill="#F06292" fill-opacity="0.39">ﾍ</text>
+<text x="830" y="-292" fill="#F06292" fill-opacity="0.45">ｷ</text>
+<text x="830" y="-274" fill="#F06292" fill-opacity="0.51">ﾈ</text>
+<text x="830" y="-256" fill="#F06292" fill-opacity="0.57">ｸ</text>
+<text x="830" y="-238" fill="#F06292" fill-opacity="0.64">ﾉ</text>
+<text x="830" y="-220" fill="#F06292" fill-opacity="0.70">ﾀ</text>
+<text x="830" y="-202" fill="#F06292" fill-opacity="0.76">ﾜ</text>
+<text x="830" y="-184" fill="#F06292" fill-opacity="0.82">ﾎ</text>
+<text x="830" y="-166" fill="#F06292" fill-opacity="0.88">ｽ</text>
+<text x="830" y="-148" fill="#F06292" fill-opacity="0.94">ｻ</text>
+<text x="830" y="-130" fill="#FFE4EE">ｿ</text>
+</g>
+<g class="c" style="animation-duration:6.69s;animation-delay:-0.98s">
+<text x="830" y="-382" fill="#F06292" fill-opacity="0.15">ﾘ</text>
+<text x="830" y="-364" fill="#F06292" fill-opacity="0.26" class="b">2</text>
+<text x="830" y="-346" fill="#F06292" fill-opacity="0.36">ﾍ</text>
+<text x="830" y="-328" fill="#F06292" fill-opacity="0.47">ﾉ</text>
+<text x="830" y="-310" fill="#F06292" fill-opacity="0.57" class="b">ﾙ</text>
+<text x="830" y="-292" fill="#F06292" fill-opacity="0.68">ﾆ</text>
+<text x="830" y="-274" fill="#F06292" fill-opacity="0.79">ｿ</text>
+<text x="830" y="-256" fill="#F06292" fill-opacity="0.89">ﾙ</text>
+<text x="830" y="-238" fill="#FFE4EE">ﾆ</text>
+</g>
+<g class="c" style="animation-duration:4.50s;animation-delay:-0.26s">
+<text x="850" y="-382" fill="#F06292" fill-opacity="0.15">ﾔ</text>
+<text x="850" y="-364" fill="#F06292" fill-opacity="0.21">ﾍ</text>
+<text x="850" y="-346" fill="#F06292" fill-opacity="0.27">ﾂ</text>
+<text x="850" y="-328" fill="#F06292" fill-opacity="0.33">ﾀ</text>
+<text x="850" y="-310" fill="#F06292" fill-opacity="0.39">ﾂ</text>
+<text x="850" y="-292" fill="#F06292" fill-opacity="0.45">ﾃ</text>
+<text x="850" y="-274" fill="#F06292" fill-opacity="0.51">ｻ</text>
+<text x="850" y="-256" fill="#F06292" fill-opacity="0.57">ｷ</text>
+<text x="850" y="-238" fill="#F06292" fill-opacity="0.64" class="b">ﾏ</text>
+<text x="850" y="-220" fill="#F06292" fill-opacity="0.70" class="b">ﾑ</text>
+<text x="850" y="-202" fill="#F06292" fill-opacity="0.76">5</text>
+<text x="850" y="-184" fill="#F06292" fill-opacity="0.82">ｾ</text>
+<text x="850" y="-166" fill="#F06292" fill-opacity="0.88">8</text>
+<text x="850" y="-148" fill="#F06292" fill-opacity="0.94">ﾁ</text>
+<text x="850" y="-130" fill="#FFE4EE">ﾈ</text>
+</g>
+<g class="c" style="animation-duration:4.50s;animation-delay:-2.50s">
+<text x="850" y="-382" fill="#F06292" fill-opacity="0.15">ﾁ</text>
+<text x="850" y="-364" fill="#F06292" fill-opacity="0.22" class="b">ﾀ</text>
+<text x="850" y="-346" fill="#F06292" fill-opacity="0.28">ﾃ</text>
+<text x="850" y="-328" fill="#F06292" fill-opacity="0.35" class="b">ｻ</text>
+<text x="850" y="-310" fill="#F06292" fill-opacity="0.41">1</text>
+<text x="850" y="-292" fill="#F06292" fill-opacity="0.48">ｺ</text>
+<text x="850" y="-274" fill="#F06292" fill-opacity="0.54">ｲ</text>
+<text x="850" y="-256" fill="#F06292" fill-opacity="0.61">ﾑ</text>
+<text x="850" y="-238" fill="#F06292" fill-opacity="0.67">ｹ</text>
+<text x="850" y="-220" fill="#F06292" fill-opacity="0.74">5</text>
+<text x="850" y="-202" fill="#F06292" fill-opacity="0.80">ﾒ</text>
+<text x="850" y="-184" fill="#F06292" fill-opacity="0.87">ﾈ</text>
+<text x="850" y="-166" fill="#F06292" fill-opacity="0.93">ﾋ</text>
+<text x="850" y="-148" fill="#FFE4EE">ﾕ</text>
+</g>
+<g class="c" style="animation-duration:4.31s;animation-delay:-3.64s">
+<text x="870" y="-382" fill="#F06292" fill-opacity="0.15">4</text>
+<text x="870" y="-364" fill="#F06292" fill-opacity="0.21">ｼ</text>
+<text x="870" y="-346" fill="#F06292" fill-opacity="0.26">ｶ</text>
+<text x="870" y="-328" fill="#F06292" fill-opacity="0.32">ﾗ</text>
+<text x="870" y="-310" fill="#F06292" fill-opacity="0.38">3</text>
+<text x="870" y="-292" fill="#F06292" fill-opacity="0.43" class="b">ｾ</text>
+<text x="870" y="-274" fill="#F06292" fill-opacity="0.49">ﾛ</text>
+<text x="870" y="-256" fill="#F06292" fill-opacity="0.55">6</text>
+<text x="870" y="-238" fill="#F06292" fill-opacity="0.60">ﾄ</text>
+<text x="870" y="-220" fill="#F06292" fill-opacity="0.66">ｵ</text>
+<text x="870" y="-202" fill="#F06292" fill-opacity="0.72">ﾒ</text>
+<text x="870" y="-184" fill="#F06292" fill-opacity="0.77">1</text>
+<text x="870" y="-166" fill="#F06292" fill-opacity="0.83">ﾒ</text>
+<text x="870" y="-148" fill="#F06292" fill-opacity="0.89">ﾆ</text>
+<text x="870" y="-130" fill="#F06292" fill-opacity="0.94">ﾙ</text>
+<text x="870" y="-112" fill="#FFE4EE">ﾐ</text>
+</g>
+<g class="c" style="animation-duration:4.31s;animation-delay:-1.48s">
+<text x="870" y="-382" fill="#F06292" fill-opacity="0.15">ｱ</text>
+<text x="870" y="-364" fill="#F06292" fill-opacity="0.26">3</text>
+<text x="870" y="-346" fill="#F06292" fill-opacity="0.36">ﾛ</text>
+<text x="870" y="-328" fill="#F06292" fill-opacity="0.47">ｼ</text>
+<text x="870" y="-310" fill="#F06292" fill-opacity="0.57" class="b">ﾈ</text>
+<text x="870" y="-292" fill="#F06292" fill-opacity="0.68">ﾝ</text>
+<text x="870" y="-274" fill="#F06292" fill-opacity="0.79">ﾗ</text>
+<text x="870" y="-256" fill="#F06292" fill-opacity="0.89">ﾇ</text>
+<text x="870" y="-238" fill="#FFE4EE">ﾍ</text>
+</g>
+<g class="c" style="animation-duration:7.86s;animation-delay:-0.56s">
+<text x="890" y="-382" fill="#F06292" fill-opacity="0.15">0</text>
+<text x="890" y="-364" fill="#F06292" fill-opacity="0.22">8</text>
+<text x="890" y="-346" fill="#F06292" fill-opacity="0.29">ﾅ</text>
+<text x="890" y="-328" fill="#F06292" fill-opacity="0.36">ﾉ</text>
+<text x="890" y="-310" fill="#F06292" fill-opacity="0.43">ｴ</text>
+<text x="890" y="-292" fill="#F06292" fill-opacity="0.50">ｷ</text>
+<text x="890" y="-274" fill="#F06292" fill-opacity="0.57">ﾐ</text>
+<text x="890" y="-256" fill="#F06292" fill-opacity="0.65">ｲ</text>
+<text x="890" y="-238" fill="#F06292" fill-opacity="0.72" class="b">ﾓ</text>
+<text x="890" y="-220" fill="#F06292" fill-opacity="0.79">ﾀ</text>
+<text x="890" y="-202" fill="#F06292" fill-opacity="0.86">ｿ</text>
+<text x="890" y="-184" fill="#F06292" fill-opacity="0.93" class="b">ｻ</text>
+<text x="890" y="-166" fill="#FFE4EE">ﾁ</text>
+</g>
+<g class="c" style="animation-duration:7.86s;animation-delay:-4.49s">
+<text x="890" y="-382" fill="#F06292" fill-opacity="0.15">7</text>
+<text x="890" y="-364" fill="#F06292" fill-opacity="0.21" class="b">ｲ</text>
+<text x="890" y="-346" fill="#F06292" fill-opacity="0.26">ﾝ</text>
+<text x="890" y="-328" fill="#F06292" fill-opacity="0.32" class="b">ﾁ</text>
+<text x="890" y="-310" fill="#F06292" fill-opacity="0.38">ﾗ</text>
+<text x="890" y="-292" fill="#F06292" fill-opacity="0.43">ﾎ</text>
+<text x="890" y="-274" fill="#F06292" fill-opacity="0.49">ﾝ</text>
+<text x="890" y="-256" fill="#F06292" fill-opacity="0.55">ﾇ</text>
+<text x="890" y="-238" fill="#F06292" fill-opacity="0.60">0</text>
+<text x="890" y="-220" fill="#F06292" fill-opacity="0.66" class="b">ﾂ</text>
+<text x="890" y="-202" fill="#F06292" fill-opacity="0.72">ﾐ</text>
+<text x="890" y="-184" fill="#F06292" fill-opacity="0.77">3</text>
+<text x="890" y="-166" fill="#F06292" fill-opacity="0.83" class="b">ｸ</text>
+<text x="890" y="-148" fill="#F06292" fill-opacity="0.89">ｹ</text>
+<text x="890" y="-130" fill="#F06292" fill-opacity="0.94">ｿ</text>
+<text x="890" y="-112" fill="#FFE4EE">ｺ</text>
+</g>
+<g class="c" style="animation-duration:6.51s;animation-delay:-3.01s">
+<text x="910" y="-382" fill="#F06292" fill-opacity="0.15">ｻ</text>
+<text x="910" y="-364" fill="#F06292" fill-opacity="0.22">ｲ</text>
+<text x="910" y="-346" fill="#F06292" fill-opacity="0.28">ﾉ</text>
+<text x="910" y="-328" fill="#F06292" fill-opacity="0.35">ﾗ</text>
+<text x="910" y="-310" fill="#F06292" fill-opacity="0.41" class="b">ﾒ</text>
+<text x="910" y="-292" fill="#F06292" fill-opacity="0.48">ｴ</text>
+<text x="910" y="-274" fill="#F06292" fill-opacity="0.54">ﾆ</text>
+<text x="910" y="-256" fill="#F06292" fill-opacity="0.61">8</text>
+<text x="910" y="-238" fill="#F06292" fill-opacity="0.67">ﾌ</text>
+<text x="910" y="-220" fill="#F06292" fill-opacity="0.74">ﾕ</text>
+<text x="910" y="-202" fill="#F06292" fill-opacity="0.80">ﾅ</text>
+<text x="910" y="-184" fill="#F06292" fill-opacity="0.87">9</text>
+<text x="910" y="-166" fill="#F06292" fill-opacity="0.93">ﾅ</text>
+<text x="910" y="-148" fill="#FFE4EE">ﾜ</text>
+</g>
+<g class="c" style="animation-duration:6.51s;animation-delay:-6.26s">
+<text x="910" y="-382" fill="#F06292" fill-opacity="0.15">ﾀ</text>
+<text x="910" y="-364" fill="#F06292" fill-opacity="0.22">ﾛ</text>
+<text x="910" y="-346" fill="#F06292" fill-opacity="0.29" class="b">ﾈ</text>
+<text x="910" y="-328" fill="#F06292" fill-opacity="0.36" class="b">ｼ</text>
+<text x="910" y="-310" fill="#F06292" fill-opacity="0.43">ﾌ</text>
+<text x="910" y="-292" fill="#F06292" fill-opacity="0.50" class="b">ﾛ</text>
+<text x="910" y="-274" fill="#F06292" fill-opacity="0.57">ｹ</text>
+<text x="910" y="-256" fill="#F06292" fill-opacity="0.65">ﾊ</text>
+<text x="910" y="-238" fill="#F06292" fill-opacity="0.72">ﾎ</text>
+<text x="910" y="-220" fill="#F06292" fill-opacity="0.79">6</text>
+<text x="910" y="-202" fill="#F06292" fill-opacity="0.86" class="b">ｳ</text>
+<text x="910" y="-184" fill="#F06292" fill-opacity="0.93">ﾚ</text>
+<text x="910" y="-166" fill="#FFE4EE">ﾜ</text>
+</g>
+<g class="c" style="animation-duration:6.31s;animation-delay:-3.96s">
+<text x="930" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾘ</text>
+<text x="930" y="-364" fill="#F06292" fill-opacity="0.27">ｸ</text>
+<text x="930" y="-346" fill="#F06292" fill-opacity="0.39">ﾌ</text>
+<text x="930" y="-328" fill="#F06292" fill-opacity="0.51">ｳ</text>
+<text x="930" y="-310" fill="#F06292" fill-opacity="0.64">ﾄ</text>
+<text x="930" y="-292" fill="#F06292" fill-opacity="0.76" class="b">ｻ</text>
+<text x="930" y="-274" fill="#F06292" fill-opacity="0.88">ﾗ</text>
+<text x="930" y="-256" fill="#FFE4EE">ﾑ</text>
+</g>
+<g class="c" style="animation-duration:6.31s;animation-delay:-0.81s">
+<text x="930" y="-382" fill="#F06292" fill-opacity="0.15">ｶ</text>
+<text x="930" y="-364" fill="#F06292" fill-opacity="0.23">ﾓ</text>
+<text x="930" y="-346" fill="#F06292" fill-opacity="0.30" class="b">ﾍ</text>
+<text x="930" y="-328" fill="#F06292" fill-opacity="0.38">ｹ</text>
+<text x="930" y="-310" fill="#F06292" fill-opacity="0.46">ﾋ</text>
+<text x="930" y="-292" fill="#F06292" fill-opacity="0.54">ﾂ</text>
+<text x="930" y="-274" fill="#F06292" fill-opacity="0.61">ｶ</text>
+<text x="930" y="-256" fill="#F06292" fill-opacity="0.69">ﾃ</text>
+<text x="930" y="-238" fill="#F06292" fill-opacity="0.77">ﾘ</text>
+<text x="930" y="-220" fill="#F06292" fill-opacity="0.85">ｿ</text>
+<text x="930" y="-202" fill="#F06292" fill-opacity="0.92">ｽ</text>
+<text x="930" y="-184" fill="#FFE4EE">ﾈ</text>
+</g>
+<g class="c" style="animation-duration:5.57s;animation-delay:-3.05s">
+<text x="950" y="-382" fill="#F06292" fill-opacity="0.15">ﾏ</text>
+<text x="950" y="-364" fill="#F06292" fill-opacity="0.20" class="b">ﾄ</text>
+<text x="950" y="-346" fill="#F06292" fill-opacity="0.26">ﾆ</text>
+<text x="950" y="-328" fill="#F06292" fill-opacity="0.31">ﾑ</text>
+<text x="950" y="-310" fill="#F06292" fill-opacity="0.36">ﾖ</text>
+<text x="950" y="-292" fill="#F06292" fill-opacity="0.42">ﾇ</text>
+<text x="950" y="-274" fill="#F06292" fill-opacity="0.47">ﾀ</text>
+<text x="950" y="-256" fill="#F06292" fill-opacity="0.52">ﾅ</text>
+<text x="950" y="-238" fill="#F06292" fill-opacity="0.57">ﾃ</text>
+<text x="950" y="-220" fill="#F06292" fill-opacity="0.63">ｾ</text>
+<text x="950" y="-202" fill="#F06292" fill-opacity="0.68" class="b">4</text>
+<text x="950" y="-184" fill="#F06292" fill-opacity="0.73" class="b">ﾔ</text>
+<text x="950" y="-166" fill="#F06292" fill-opacity="0.79">ﾇ</text>
+<text x="950" y="-148" fill="#F06292" fill-opacity="0.84">ｴ</text>
+<text x="950" y="-130" fill="#F06292" fill-opacity="0.89">8</text>
+<text x="950" y="-112" fill="#F06292" fill-opacity="0.95">2</text>
+<text x="950" y="-94" fill="#FFE4EE">ﾒ</text>
+</g>
+<g class="c" style="animation-duration:5.57s;animation-delay:-0.27s">
+<text x="950" y="-382" fill="#F06292" fill-opacity="0.15">ﾜ</text>
+<text x="950" y="-364" fill="#F06292" fill-opacity="0.23">ｺ</text>
+<text x="950" y="-346" fill="#F06292" fill-opacity="0.32">ﾛ</text>
+<text x="950" y="-328" fill="#F06292" fill-opacity="0.41">ﾜ</text>
+<text x="950" y="-310" fill="#F06292" fill-opacity="0.49">ﾘ</text>
+<text x="950" y="-292" fill="#F06292" fill-opacity="0.57">7</text>
+<text x="950" y="-274" fill="#F06292" fill-opacity="0.66">ｷ</text>
+<text x="950" y="-256" fill="#F06292" fill-opacity="0.74">2</text>
+<text x="950" y="-238" fill="#F06292" fill-opacity="0.83">ﾏ</text>
+<text x="950" y="-220" fill="#F06292" fill-opacity="0.92">ﾙ</text>
+<text x="950" y="-202" fill="#FFE4EE">0</text>
+</g>
+<g class="c" style="animation-duration:4.07s;animation-delay:-3.55s">
+<text x="970" y="-382" fill="#F06292" fill-opacity="0.15">ﾋ</text>
+<text x="970" y="-364" fill="#F06292" fill-opacity="0.27" class="b">ﾖ</text>
+<text x="970" y="-346" fill="#F06292" fill-opacity="0.39">ﾊ</text>
+<text x="970" y="-328" fill="#F06292" fill-opacity="0.51" class="b">ﾕ</text>
+<text x="970" y="-310" fill="#F06292" fill-opacity="0.64">9</text>
+<text x="970" y="-292" fill="#F06292" fill-opacity="0.76">ﾘ</text>
+<text x="970" y="-274" fill="#F06292" fill-opacity="0.88">ﾉ</text>
+<text x="970" y="-256" fill="#FFE4EE">ﾝ</text>
+</g>
+<g class="c" style="animation-duration:4.07s;animation-delay:-1.51s">
+<text x="970" y="-382" fill="#F06292" fill-opacity="0.15">ﾃ</text>
+<text x="970" y="-364" fill="#F06292" fill-opacity="0.21">ﾃ</text>
+<text x="970" y="-346" fill="#F06292" fill-opacity="0.27">ﾒ</text>
+<text x="970" y="-328" fill="#F06292" fill-opacity="0.33">ﾉ</text>
+<text x="970" y="-310" fill="#F06292" fill-opacity="0.39">ｱ</text>
+<text x="970" y="-292" fill="#F06292" fill-opacity="0.45">9</text>
+<text x="970" y="-274" fill="#F06292" fill-opacity="0.51">ﾉ</text>
+<text x="970" y="-256" fill="#F06292" fill-opacity="0.57">ｼ</text>
+<text x="970" y="-238" fill="#F06292" fill-opacity="0.64" class="b">6</text>
+<text x="970" y="-220" fill="#F06292" fill-opacity="0.70">ﾕ</text>
+<text x="970" y="-202" fill="#F06292" fill-opacity="0.76" class="b">ｿ</text>
+<text x="970" y="-184" fill="#F06292" fill-opacity="0.82">ﾆ</text>
+<text x="970" y="-166" fill="#F06292" fill-opacity="0.88">8</text>
+<text x="970" y="-148" fill="#F06292" fill-opacity="0.94">ﾀ</text>
+<text x="970" y="-130" fill="#FFE4EE">ｾ</text>
+</g>
+<g class="c" style="animation-duration:7.87s;animation-delay:-7.02s">
+<text x="990" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ｲ</text>
+<text x="990" y="-364" fill="#F06292" fill-opacity="0.27">ﾕ</text>
+<text x="990" y="-346" fill="#F06292" fill-opacity="0.39">ﾄ</text>
+<text x="990" y="-328" fill="#F06292" fill-opacity="0.51">4</text>
+<text x="990" y="-310" fill="#F06292" fill-opacity="0.64">ﾘ</text>
+<text x="990" y="-292" fill="#F06292" fill-opacity="0.76">ﾒ</text>
+<text x="990" y="-274" fill="#F06292" fill-opacity="0.88">1</text>
+<text x="990" y="-256" fill="#FFE4EE">ﾉ</text>
+</g>
+<g class="c" style="animation-duration:7.87s;animation-delay:-3.08s">
+<text x="990" y="-382" fill="#F06292" fill-opacity="0.15" class="b">ﾇ</text>
+<text x="990" y="-364" fill="#F06292" fill-opacity="0.21">ﾜ</text>
+<text x="990" y="-346" fill="#F06292" fill-opacity="0.27">ｱ</text>
+<text x="990" y="-328" fill="#F06292" fill-opacity="0.33">ﾒ</text>
+<text x="990" y="-310" fill="#F06292" fill-opacity="0.39">ﾋ</text>
+<text x="990" y="-292" fill="#F06292" fill-opacity="0.45">ﾊ</text>
+<text x="990" y="-274" fill="#F06292" fill-opacity="0.51">ﾕ</text>
+<text x="990" y="-256" fill="#F06292" fill-opacity="0.57">ｽ</text>
+<text x="990" y="-238" fill="#F06292" fill-opacity="0.64">ﾐ</text>
+<text x="990" y="-220" fill="#F06292" fill-opacity="0.70">4</text>
+<text x="990" y="-202" fill="#F06292" fill-opacity="0.76">ﾖ</text>
+<text x="990" y="-184" fill="#F06292" fill-opacity="0.82">ﾒ</text>
+<text x="990" y="-166" fill="#F06292" fill-opacity="0.88">ｶ</text>
+<text x="990" y="-148" fill="#F06292" fill-opacity="0.94">ﾅ</text>
+<text x="990" y="-130" fill="#FFE4EE">ｵ</text>
+</g>
+</svg>
