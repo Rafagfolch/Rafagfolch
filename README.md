@@ -31,4 +31,6 @@
   <a href="mailto:rafaellagonzfolq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:D81B60,100:F48FB1&height=120&section=footer" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rafagfolch/Rafagfolch/output/github-snake-pink.svg" />
+</p>
