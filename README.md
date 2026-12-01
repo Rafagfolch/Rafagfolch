@@ -1,7 +1,7 @@
 <img width="100%" src="https://raw.githubusercontent.com/Rafagfolch/Rafagfolch/main/matrix-pink.svg" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F06292&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%26+Sales+advisor+%40+byron.solutions" />
+  <img src="./glitch-intro.svg" />
 </p>
 
 <p align="center">
