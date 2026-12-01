@@ -1,7 +1,7 @@
 <img width="100%" src="https://raw.githubusercontent.com/Rafagfolch/Rafagfolch/main/matrix-pink.svg" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F06292&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%26+Sales+advisor+%40+byron.solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F06292&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%26+Sales+advisor+%40+byron.solutions" />
 </p>
 
 <p align="center">
@@ -17,10 +17,7 @@
 
 ### 🛠️ Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,git,vscode,linux,debian,kali" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" />
 </p>
 
 ### 📊 GitHub stats
@@ -30,8 +27,8 @@
 
 ### 🤝 Connect with me
 <p align="center">
-  <a href="SEU_LINK_DO_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/rafaella-gonzales-folchitto-86b88b123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:rafaellagonzfolq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:D81B60,100:F48FB1&height=120&section=footer" />
