@@ -8,26 +8,26 @@
   <img src="https://komarev.com/ghpvc/?username=Rafagfolch&color=F06292&style=flat-square&label=Profile+views" />
 </p>
 
-### 👩‍💻 About me
-- 🎓 Computer Science student at **UNIFEI**
-- 💼 Sales advisor at **byron.solutions**, a web development junior enterprise
-- 🔐 Currently working on: an AES-128 implementation in C++
-- 🌱 Learning: algorithms, cryptography and AI
-- 📫 Open to internship opportunities
+### About me
+- Computer Science student at **UNIFEI**
+- Sales advisor at **byron.solutions**, a web development junior enterprise
+- Currently working on: an AES-128 implementation in C++
+- Learning: algorithms, cryptography and AI
+- Open to internship opportunities
 
-### 🛠️ Skills
+### Skills
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" />
 </p>
 
-### 📊 GitHub stats
+### GitHub stats
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Rafagfolch&theme=tokyonight&hide_border=true" />
 </p>
 
-### 🤝 Connect with me
+### Connect with me
 <p align="center">
-  <a href="www.linkedin.com/in/rafaella-gonzales-folchitto-86b88b123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rafaella-gonzales-folchitto-86b88b123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:rafaellagonzfolq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
