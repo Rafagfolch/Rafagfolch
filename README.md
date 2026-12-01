@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:58A6FF&height=160&section=header&text=Rafaella%20Gonzales&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC2EB,100:F06292&height=160&section=header&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;CTF+Player+%40+HawkSec;Web+Dev+%40+byron.solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Rafaella!;Computer+Science+Student+%40+UNIFEI;Web+Dev+%40+byron.solutions" />
 </p>
 
 <p align="center">
@@ -15,17 +15,14 @@
 - 🌱 Learning: algorithms, cryptography and AI
 - 📫 Open to internship opportunities
 
-### 🛠️ Tech stack
+### 🛠️ Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,git,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,git,vscode,linux,debian,kali" />
 </p>
 
-### 📊 GitHub activity
+### 📊 GitHub stats
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Rafagfolch&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rafagfolch&theme=tokyo-night&hide_border=true" />
 </p>
 
 ### 🤝 Connect with me
@@ -34,4 +31,4 @@
   <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1a1b27&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F06292,100:FBC2EB&height=120&section=footer" />
