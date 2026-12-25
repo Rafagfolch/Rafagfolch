@@ -14,16 +14,8 @@ Currently learning cryptography and AI, and open to software engineering interns
 
 ## Skills
 
-<p>
-  <img src="https://cdn.simpleicons.org/c/a78bfa" height="26" alt="C" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/a78bfa" height="26" alt="C++" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/python/a78bfa" height="26" alt="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/html5/a78bfa" height="26" alt="HTML" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/css/a78bfa" height="26" alt="CSS" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/a78bfa" height="26" alt="Git" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/linux/a78bfa" height="26" alt="Linux" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/debian/a78bfa" height="26" alt="Debian" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kalilinux/a78bfa" height="26" alt="Kali" />&nbsp;&nbsp;&nbsp;&nbsp;
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" alt="C, C++, Python, HTML, CSS, Git, VS Code, Linux, Debian, Kali" />
 </p>
 
 ## Activity
