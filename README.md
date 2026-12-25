@@ -29,6 +29,3 @@ I work where technology meets business: I build software, and I help bring it to
   <a href="mailto:rafaellagonzfolq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rafagfolch/Rafagfolch/output/github-snake-pink.svg" />
-</p>
