@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./fita-violeta-centro.webp" width="600" alt="Fita 3D animada em rosa e violeta" />
-</p>
+<img src="./fita-rosa-lisa.webp" width="100%" alt="Animated 3D ribbon in pink and purple" />
 
 ## About me
 
