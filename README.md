@@ -18,11 +18,6 @@ I work where technology meets business: I build software, and I help bring it to
   <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" />
 </p>
 
-### GitHub stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rafagfolch&theme=tokyonight&hide_border=true" />
-</p>
-
 ### Connect with me
 <p align="center">
   <a href="https://www.linkedin.com/in/rafaella-gonzales-folchitto-86b88b123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
