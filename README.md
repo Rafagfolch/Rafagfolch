@@ -17,7 +17,8 @@ I work where technology meets business: I build software, and I help bring it to
 - Computer Science at the Federal University of Itajubá (UNIFEI), Brazil
 - Co-founder of [Tehra](https://tehra.com.br/), a technology company
 - Director of Sales & Marketing at byron.solutions, a web development junior enterprise
-- Learning algorithms, cryptography and AI
+- Learning cryptography and AI
+- Open to software engineering internships
 
 ### Skills
 
