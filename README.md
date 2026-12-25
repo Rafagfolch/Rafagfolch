@@ -1,11 +1,5 @@
-<img width="100%" src="https://raw.githubusercontent.com/Rafagfolch/Rafagfolch/main/matrix-pink.svg" />
-
 <p align="center">
-  <img src="./glitch-typing.svg" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rafagfolch&color=F06292&style=flat-square&label=Profile+views" />
+  <img src="./fita-violeta-centro.webp" width="600" alt="Fita 3D animada em rosa e violeta" />
 </p>
 
 ## About me
