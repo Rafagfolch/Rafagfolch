@@ -8,14 +8,19 @@
   <img src="https://komarev.com/ghpvc/?username=Rafagfolch&color=F06292&style=flat-square&label=Profile+views" />
 </p>
 
-### About me
-- Computer Science student at **UNIFEI**
-- Sales advisor at **byron.solutions**, a web development junior enterprise
-- Currently working on: an AES-128 implementation in C++
-- Learning: algorithms, cryptography and AI
-- Open to internship opportunities
+## About me
+
+**Co-founder of [Tehra](https://tehra.com.br/)** · **Director of Sales & Marketing at byron.solutions** · **Computer Science student at UNIFEI**
+
+I work where technology meets business: I build software, and I help bring it to market.
+
+- Computer Science at the Federal University of Itajubá (UNIFEI), Brazil
+- Co-founder of [Tehra](LINK_DA_TEHRA), a technology company
+- Director of Sales & Marketing at byron.solutions, a web development junior enterprise
+- Learning algorithms, cryptography and AI
 
 ### Skills
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,vscode,linux,debian,kali" />
 </p>
